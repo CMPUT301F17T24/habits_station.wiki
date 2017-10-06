@@ -6,7 +6,7 @@ Welcome to the habits_station wiki!
 
 2. [User Interface and Storyboard](https://github.com/CMPUT301F17T24/habits_station/wiki/User-Interface-and-Storyboard)
 
-3. Glossary
+3. [Glossary](https://github.com/CMPUT301F17T24/habits_station/wiki/Glossary)
 
 4. Release plan
 
