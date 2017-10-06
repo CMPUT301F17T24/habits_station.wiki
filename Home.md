@@ -8,5 +8,5 @@ Welcome to the habits_station wiki!
 
 3. [Glossary](https://github.com/CMPUT301F17T24/habits_station/wiki/Glossary)
 
-4. Release plan
+4. [Release plan](https://github.com/CMPUT301F17T24/habits_station/wiki/Release-plan)
 
