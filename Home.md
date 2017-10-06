@@ -2,6 +2,8 @@ Welcome to the habits_station wiki!
 
 1. Requirements Specification
 
+            [Use Cases](https://github.com/CMPUT301F17T24/habits_station/wiki/Use-Cases)
+
 2. User Interface and Storyboard
 
 3. Glossary
