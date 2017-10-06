@@ -48,7 +48,7 @@
 
 *    05.03.01 View list of habit statuses of the followed participants (order by participant identifier then habit  title)
 
-## Geolocation and Maps (Jimmy)
+## Geolocation and Maps
 *    06.01.01 add_current_location(optional)
 
 *    06.02.01 view_map(from filtered habit history)
