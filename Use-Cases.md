@@ -33,8 +33,11 @@
 *    02.07.01 Limit the photos of habit events to 65536 bytes
 
 ## Profile
-*    03.01.01 Users can be uniquely identified.
+*    03.01.01 Sign up.
 
+*    03.21.01 Sign in.
+
+## Filter Habit History
 *    04.01.01 A list of habit history can be sorted in reverse chronological order (most recent coming first).
 
 *    04.02.01 Filter a user’s habit history list to show only a particular type of habit given.
@@ -62,3 +65,6 @@
 
 
 ## "Wow" Factor
+
+
+
