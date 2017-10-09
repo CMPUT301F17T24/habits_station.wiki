@@ -35,7 +35,7 @@
 ## Profile
 *    03.01.01 Sign up.
 
-*    03.21.01 Sign in.
+*    03.02.01 Sign in.
 
 ## Filter Habit History
 *    04.01.01 A list of habit history can be sorted in reverse chronological order (most recent coming first).
@@ -67,7 +67,7 @@
 ## "Wow" Factor
 
 -------------------------------- 
-### UC 03.01
+### UC 03.01.02
 
 **Item** | **Description**
 --- | ---
@@ -83,7 +83,7 @@ Related Use Cases
 Related User Stories
 Test Cases
 
-### UC 03.02
+### UC 03.02.02
 
 **Item** | **Description**
 --- | ---
