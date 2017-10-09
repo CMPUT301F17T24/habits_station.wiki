@@ -67,7 +67,7 @@
 ## "Wow" Factor
 
 -------------------------------- 
-### UC 03.01.02
+### UC 03.01.01
 
 **Item** | **Description**
 --- | ---
@@ -83,7 +83,7 @@ Related Use Cases
 Related User Stories
 Test Cases
 
-### UC 03.02.02
+### UC 03.02.01
 
 **Item** | **Description**
 --- | ---
