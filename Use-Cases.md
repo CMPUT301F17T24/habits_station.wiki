@@ -68,3 +68,25 @@
 
 
 
+
+
+-------------------------------- 
+### 05.01.01
+| Title  | Description |
+| ------------- | ------------- |
+| Use Case Name |  Follow other’s habits | 
+| Participating Actors |  Follow_Share | 
+| Goal | Follow _Share allows the user to follow other’s habits (all/  partial / most recent) |
+| Tigger | Follow_Share chooses the search option |
+| Precondition | Follow_Share knows the keywords related to some habit |
+| Postcondition | On Success, Followe_Share allows the user to follow other’s habits (all/  partial / most recent)
+If failure,  Followe_Share denies the follow request |
+| Basic Flow | 1.System prompts Follow_User to enter keywords
+||2.Follow_Share submits the keyword
+||3.System lists matching habits, prompting for a selection
+||4.Follow_Share browses and select a habit
+||5.Follow_Share chooses: follow 
+||6.System checks if the habit is allowed to be followed  |
+| Exceptions |1.If there is no matching habit
+||2.System displays an error
+||3.System returns to step 1  |
