@@ -45,11 +45,11 @@
 *    04.03.01 Filter a user’s habit history list to show only habit events whose comment text contains a given word.
 
 ## Habit Following and Sharing
-*    05.01.01  Get permission to follow other’s habits(all / partial / most recent)
+*    05.01.01  Follow other’s habits  
 
-*    05.02.01  Get permission to follow the user’s habits(all / partial / most recent)
+*    05.02.01  Follow the user’s habits
 
-*    05.03.01 View list of habit statuses of the followed participants (order by participant identifier then habit  title)
+*    05.03.01 View habit list
 
 ## Geolocation and Maps
 *    06.01.01 add_current_location(optional)
@@ -147,7 +147,7 @@ Related Use Cases | UC 04.01.01
 Related User Stories
 Test Cases
 -------------------------------- 
-### 05.01.01
+### UC 05.01.01
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name |  Follow other’s habits | 
@@ -166,3 +166,39 @@ If failure,  Followe_Share denies the follow request |
 | Exceptions |1.If there is no matching habit
 ||2.System displays an error
 ||3.System returns to step 1  |
+
+### UC 05.01.02
+| Title  | Description |
+| ------------- | ------------- |
+| Use Case Name | Follow the user’s habits |
+| Participating Actors | Follow_Share |
+| Goal | Follow _Share allows the others to follow the current user’s habits (all/  partial / most recent) |
+| Tigger | Follow_Share chooses the search option |
+| Precondition | Follow_Share knows the keywords related to the current user’s habit |
+| Postcondition | On Success, Followe_Share allows others to follow the current user’s habits (all/  partial / most recent) If failure,  Followe_Share denies other users’ requests |
+| Basic Flow | 1.System prompts Follow_User to enter keywords
+|| 2.Follow_Share submits the keyword
+|| 3.System lists matching habits of the current user, prompting for a selection
+|| 4.Follow_Share browses and select a habit
+|| 5.Follow_Share chooses: follow 
+|| 6.System checks if the current user’s  habit is allowed to be followed |
+| Exceptions | 1.If there is no matching habit
+|| 2.System displays an error
+|| 3.System returns to step 1 |
+
+
+### UC 05.03.01
+| Title  | Description |
+| ------------- | ------------- |
+| Use Case Name | View habit list |
+| Participating Actors | Follow_Share |
+| Goal | Follow _Share shows the following users’ habit statuses (all/  partial / most recent) |
+| Tigger | Follow_Share chooses the search option |
+| Precondition | Follow_Share knows the current user’s following habits |
+| Postcondition | On Success, Followe_Share shows the following users’ habit statuses (all/  partial / most recent) |
+| Basic Flow |1.System prompts Follow_User to do the next action
+||2.Follow_Share chooses: view
+||3.System shows the habit list,ordering by participant identifier then habit title. |
+| Exceptions | 1.If there is no following habit
+||2.System displays an error
+||3.System returns to step 1 |
