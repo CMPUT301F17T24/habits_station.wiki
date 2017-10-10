@@ -18,19 +18,19 @@
 *    01.08.01 check_habit_type 		                      //visual & statistical status → what’s left		
 
 ## Habit Events
-*    02.01.01 Add a history list holds all old habits
+*    02.01.01 Add history list 
 
-*    02.02.01 The user can add comment to habit events
+*    02.02.01 Add comment
 
-*    02.03.01 The user can add photos to habit events
+*    02.03.01 Add photo
 
-*    02.04.01 The user able to view the detail of habit events
+*    02.04.01 View detail
 
-*    02.05.01 The user able to edit the detail of habit events associated with individual user
+*    02.05.01 Edit detail
 
-*    02.06.01 The user able to delete the habit event associated with individual user
+*    02.06.01 Delete habit event 
 
-*    02.07.01 Limit the photos of habit events to 65536 bytes
+*    02.07.01 Limit photo
 
 ## Profile
 *    03.01.01 Sign up.
@@ -65,6 +65,115 @@
 
 
 ## "Wow" Factor
+-------------------------------- 
+### US 02.01.01
+| Title  | Description |
+| ------------- | ------------- |
+| Use Case Name | History list |
+| Participating Actors | Habit events |
+| Goal | Add a history list holds all old habits |
+| Tigger | Habit events uses a history list |
+| Precondition | Existing at least one habit event |
+| Postcondition | On Success,Add habit event into history list |
+| Basic Flow | 1.System add habit event into list
+|| 2.System shows the history list |
+| Exceptions | 1.If there is no available habit events
+|| 2.System displays an message| 
+
+
+### US 02.02.01
+| Title  | Description |
+| ------------- | ------------- |
+| Use Case Name | Comment |
+| Participating Actors | Habit events |
+| Goal | Add a comment to habit events |
+| Tigger | User click comment |
+| Precondition | User click comment |
+| Postcondition | On Success,Add comment |
+| Basic Flow | 1.System listen to the user click
+|| 2.System shows the textview
+|| 3.System add comment |
+| Exceptions | 1.If there is input invalid
+|| 2.System displays an message |
+
+
+### US 02.03.01
+| Title  | Description |
+| ------------- | ------------- |
+| Use Case Name | Add photo |
+| Participating Actors | Habit events |
+| Goal | Add a photo to habit events |
+| Tigger | User click photo |
+| Precondition | User click photo |
+| Postcondition | On Success,Add photo to habit |
+| Basic Flow | 1.System listen to the user click
+|| 2.System let user choose the photo
+|| 3.System add photo |
+| Exceptions | 1.If there is oversize
+|| 2.System displays an error |
+
+
+### US 02.04.01
+| Title  | Description |
+| ------------- | ------------- |
+| Use Case Name | View detail |
+| Participating Actors | Habit events |
+| Goal | View details of habit events |
+| Tigger | User click habit events |
+| Precondition | User click habit event |
+| Postcondition | On Success,show details in view |
+| Basic Flow | 1.System listen to the user click
+|| 2.System shows the detail view |
+| Exceptions | 1.If nothing to show
+|| 2.System do not response |
+
+### US 02.05.01
+| Title  | Description |
+| ------------- | ------------- |
+| Use Case Name | Edit detail |
+| Participating Actors | Habit events |
+| Goal | Edit detail of habit events |
+| Tigger | User click comment |
+| Precondition | User click comment |
+| Postcondition | On Success, edit details |
+| Basic Flow | 1.System listen to the user click
+|| 2.System check the user eligibility of editing
+|| 3.System show textview let user input
+|| 4.System update the details |
+| Exceptions | 1.If user do not have permit to edit
+|| 2.System displays an message |
+
+### US 02.06.01
+| Title  | Description |
+| ------------- | ------------- |
+| Use Case Name | Delete habit event |
+| Participating Actors | Habit events |
+| Goal | Delete a habit events |
+| Tigger | User click delete |
+| Precondition | Exist a bait event |
+| Postcondition | On Success, Delete the habit event |
+| Basic Flow | 1.System listen to the user click
+|| 2.System check the user eligibility of editing
+|| 3.System delete the habit event |
+| Exceptions | 1.If user do not have permit to delete
+|| 2.System displays an message |
+
+### US 02.07.01
+| Title  | Description |
+| ------------- | ------------- |
+| Use Case Name | Limit photo |
+| Participating Actors | Habit events |
+| Goal | Check a photo size |
+| Tigger | User add photo |
+| Precondition | User add photo |
+| Postcondition | On Success,Add photo to habit |
+| Basic Flow | 1.System listen to the user click
+|| 2.System let user choose the photo
+|| 3.System check the size of photo
+|| 4.System add the photo |
+| Exceptions | 1.If there is oversize
+|| 2.System displays an error |
+
 
 -------------------------------- 
 ### UC 03.01.01
