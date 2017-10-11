@@ -3,7 +3,7 @@
 ## Habits
 * 01.01.01 Add new habit
 
-*    01.02.01 plan(date)		                               //show alarm in date format
+*    01.02.01 Show alarm		                              
 
 *    01.03.01 view_details
 
@@ -83,6 +83,17 @@
 || 3.when to start |
 | Exceptions | 1.len(habit_title) <= 20 && len(habit_reason) <= 30 |
 
+### US 01.02.01 
+| Title  | Description |
+| ------------- | ------------- | 
+| Use Case Name | Show alarm |
+| Participating Actors | People who wants manage Habits|
+| Goal |show alarm in date format |
+| Tigger | The day comes |
+| Precondition | User already set a date |
+| Postcondition | Show alarm |
+| Basic Flow | Show alarm |
+| Exceptions | Show alarm |
 
 -------------------------------- 
 
