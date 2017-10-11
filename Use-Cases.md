@@ -38,11 +38,11 @@
 *    03.02.01 Sign in.
 
 ## Filter Habit History
-*    04.01.01 A list of habit history can be sorted in reverse chronological order (most recent coming first).
+*    04.01.01 Sort the list of habit history in reverse chronological order (most recent coming first).
 
-*    04.02.01 Filter a user’s habit history list to show only a particular type of habit given.
+*    04.02.01 Filter habit history (given a particular type).
 
-*    04.03.01 Filter a user’s habit history list to show only habit events whose comment text contains a given word.
+*    04.03.01 Filter habit history (given a word from comment text).
 
 ## Habit Following and Sharing
 *    05.01.01  Follow other’s habits  
