@@ -1,7 +1,10 @@
 Release plan
+
 Oct. 23, 2017 (PART 3 DUE)
 Unit test
+
 Basic model structure decided
+
 UML graph of most important anticipated class
 
 Nov. 13, 2017 (PART 4 DUE)
