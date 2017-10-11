@@ -2,12 +2,13 @@ Release plan
 
 ## Oct. 23, 2017 (PART 3 DUE)
 
-1. Unit test
+1. Design unit test for functions
 
 2. Basic model structure decided
 
 3. UML graph of most important anticipated class
 
+4. Draw all UI in Android Studio with buttons, text view,  and list view elements named.
 
 ## Nov. 13, 2017 (PART 4 DUE)
 
@@ -63,5 +64,4 @@ Release plan
 10. Detect the habit event of a user or his/her following users within 5 km of his/her current location
 
 11. Highlight habit events found from above
-
 
