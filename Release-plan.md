@@ -1,6 +1,6 @@
 Release plan
 
-Oct. 23, 2017 (PART 3 DUE)
+## Oct. 23, 2017 (PART 3 DUE)
 
 Unit test
 
@@ -9,7 +9,7 @@ Basic model structure decided
 UML graph of most important anticipated class
 
 
-Nov. 13, 2017 (PART 4 DUE)
+## Nov. 13, 2017 (PART 4 DUE)
 
 Create account
 
@@ -40,7 +40,7 @@ Filter the habit based on the type or comment given
 Add, edit or delete a habit offline
 
 
-Dec. 4, 2017 (PART 5 DUE)
+## Dec. 4, 2017 (PART 5 DUE)
 
 User can be uniquely identifiable
 
