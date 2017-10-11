@@ -13,7 +13,7 @@
 
 *    01.06.01 len(habit_title) <= 20 && len(habit_reason) <= 30
 
-*    01.07.01	check_schedule                                //check_today_plan
+*    01.07.01	Check schedule                             
 
 *    01.08.01 check_habit_type 		                      //visual & statistical status → what’s left		
 
@@ -95,7 +95,6 @@
 | Basic Flow |1. Show alarm |
 | Exceptions | Show alarm |
 
-
 ### US 01.03.01
 | Title  | Description |
 | ------------- | ------------- | 
@@ -140,8 +139,18 @@
 | Exceptions |
 
 
-
-
+### US 01.07.01
+| Title  | Description |
+| ------------- | ------------- |
+| Use Case Name | Check schedule
+| Participating Actors | People who wants manage Habits
+| Goal | Check schedule 
+| Tigger | Click check schedule
+| Precondition | Already has habits and date
+| Postcondition | Schedule shows up
+| Basic Flow | 1.click schedule
+|| 2. Schedule shows up
+| Exceptions |There is no habit
 
 
 -------------------------------- 
