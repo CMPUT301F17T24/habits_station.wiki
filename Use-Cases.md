@@ -1,7 +1,7 @@
 # **UC Menu**
 
 ## Habits
-* 01.01.01 Add new habit (title, reason, date_to_start)
+* 01.01.01 Add new habit
 
 *    01.02.01 plan(date)		                               //show alarm in date format
 
@@ -67,6 +67,24 @@
 ## "Wow" Factor
 -------------------------------- 
 
+
+-------------------------------- 
+### US 01.01.01
+| Title  | Description |
+| ------------- | ------------- | 
+| Use Case Name| Add new habit|
+| Participating Actors | People who wants manage Habits |
+| Goal| Add a new habit|
+| Tigger | Click add |
+| Precondition | User know what habit is and habit’s detail| 
+| Postcondition | Append a habit into list and show up on screen |
+| Basic Flow | 1.user enter habit name 
+|| 2.enter why add the habit
+|| 3.when to start |
+| Exceptions | 1.len(habit_title) <= 20 && len(habit_reason) <= 30 |
+
+
+-------------------------------- 
 
 ### US 02.01.01
 | Title  | Description |
