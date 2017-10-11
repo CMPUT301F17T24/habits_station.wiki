@@ -15,7 +15,7 @@
 
 *    01.07.01	Check schedule                             
 
-*    01.08.01 check_habit_type 		                      //visual & statistical status → what’s left		
+*    01.08.01 Check habit type 	                      		
 
 ## Habit Events
 *    02.01.01 Add history list 
@@ -151,6 +151,21 @@
 | Basic Flow | 1.click schedule
 || 2. Schedule shows up
 | Exceptions |There is no habit
+
+### US 01.08.01
+| Title  | Description |
+| ------------- | ------------- |
+| Use Case Name | Check habit type 
+| Participating Actors | People who wants manage Habits
+| Goal | Check what kind of habit 
+| Tigger | Click status of a habit in detail
+| Precondition | Habit exists
+| Postcondition | visual & statistical status show up
+| Basic Flow | 1 click detail of an habit
+||2. Click status
+| Exceptions |
+
+
 
 
 -------------------------------- 
