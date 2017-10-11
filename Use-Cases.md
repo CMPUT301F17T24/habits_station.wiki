@@ -5,11 +5,11 @@
 
 *    01.02.01 Show alarm		                              
 
-*    01.03.01 view_details
+*    01.03.01 view details
 
-*    01.04.01 edit_detail
+*    01.04.01  Edit detail 
 
-*    01.05.01 delete_habbit
+*    01.05.01  Delete habit
 
 *    01.06.01 len(habit_title) <= 20 && len(habit_reason) <= 30
 
@@ -92,8 +92,57 @@
 | Tigger | The day comes |
 | Precondition | User already set a date |
 | Postcondition | Show alarm |
-| Basic Flow | Show alarm |
+| Basic Flow |1. Show alarm |
 | Exceptions | Show alarm |
+
+
+### US 01.03.01
+| Title  | Description |
+| ------------- | ------------- | 
+| Use Case Name | View details  
+| Participating Actors | People who wants manage Habits |
+| Goal | Show details of a habit |
+| Tigger | Click one habit |
+| Precondition | Habit exists |
+| Postcondition | A new detail page shows up |
+| Basic Flow | 1 click
+|| 2 show up |
+| Exceptions | |
+
+
+### US 01.04.01
+| Title  | Description |
+| ------------- | ------------- |
+| Use Case Name | Edit detail |
+| Participating Actors | People who wants manage Habits |
+| Goal | Details are updated |
+| Tigger | User click edit |
+| Precondition | Habit exists |
+| Postcondition | Info has been updated |
+| Basic Flow | 1. Click
+|| 2. Enter information |
+| Exceptions | 1 lack of information
+|| 2..len(habit_title) <= 20 && len(habit_reason) <= 30 |
+
+
+
+### US 01.05.01
+| Title  | Description |
+| ------------- | ------------- |
+| Use Case Name | Delete habit
+| Participating Actors | People who wants manage Habits
+| Goal | One habit has been deleted
+| Tigger | User click delete
+| Precondition | Habit exists
+| Postcondition | Habit Gone
+| Basic Flow | 1.User click delete
+|| 2.User confirm|
+| Exceptions |
+
+
+
+
+
 
 -------------------------------- 
 
