@@ -82,6 +82,13 @@
 || 2.enter why add the habit
 || 3.when to start |
 | Exceptions | 1.len(habit_title) <= 20 && len(habit_reason) <= 30 |
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
 
 ### US 01.02.01 
 | Title  | Description |
@@ -94,6 +101,13 @@
 | Postcondition | Show alarm |
 | Basic Flow |1. Show alarm |
 | Exceptions | Show alarm |
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
 
 ### US 01.03.01
 | Title  | Description |
@@ -107,7 +121,13 @@
 | Basic Flow | 1 click
 || 2 show up |
 | Exceptions | |
-
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
 
 ### US 01.04.01
 | Title  | Description |
@@ -122,7 +142,13 @@
 || 2. Enter information |
 | Exceptions | 1 lack of information
 || 2..len(habit_title) <= 20 && len(habit_reason) <= 30 |
-
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
 
 
 ### US 01.05.01
@@ -137,7 +163,13 @@
 | Basic Flow | 1.User click delete
 || 2.User confirm|
 | Exceptions |
-
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
 
 ### US 01.07.01
 | Title  | Description |
@@ -151,6 +183,13 @@
 | Basic Flow | 1.click schedule
 || 2. Schedule shows up
 | Exceptions |There is no habit
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
 
 ### US 01.08.01
 | Title  | Description |
@@ -164,7 +203,13 @@
 | Basic Flow | 1 click detail of an habit
 ||2. Click status
 | Exceptions |
-
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
 
 
 
@@ -183,7 +228,13 @@
 || 2.System shows the history list |
 | Exceptions | 1.If there is no available habit events
 || 2.System displays an message| 
-
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
 
 ### US 02.02.01
 | Title  | Description |
@@ -199,7 +250,13 @@
 || 3.System add comment |
 | Exceptions | 1.If there is input invalid
 || 2.System displays an message |
-
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
 
 ### US 02.03.01
 | Title  | Description |
@@ -215,7 +272,13 @@
 || 3.System add photo |
 | Exceptions | 1.If there is oversize
 || 2.System displays an error |
-
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
 
 ### US 02.04.01
 | Title  | Description |
@@ -230,6 +293,14 @@
 || 2.System shows the detail view |
 | Exceptions | 1.If nothing to show
 || 2.System do not response |
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
+
 
 ### US 02.05.01
 | Title  | Description |
@@ -246,6 +317,14 @@
 || 4.System update the details |
 | Exceptions | 1.If user do not have permit to edit
 || 2.System displays an message |
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
+
 
 ### US 02.06.01
 | Title  | Description |
@@ -261,6 +340,14 @@
 || 3.System delete the habit event |
 | Exceptions | 1.If user do not have permit to delete
 || 2.System displays an message |
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
+
 
 ### US 02.07.01
 | Title  | Description |
@@ -277,6 +364,14 @@
 || 4.System add the photo |
 | Exceptions | 1.If there is oversize
 || 2.System displays an error |
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
+
 
 
 -------------------------------- 
@@ -388,6 +483,14 @@ If failure,  Followe_Share denies the follow request |
 | Exceptions |1.If there is no matching habit
 ||2.System displays an error
 ||3.System returns to step 1  |
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
+
 
 ### UC 05.01.02
 | Title  | Description |
@@ -407,6 +510,13 @@ If failure,  Followe_Share denies the follow request |
 | Exceptions | 1.If there is no matching habit
 || 2.System displays an error
 || 3.System returns to step 1 |
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
 
 
 ### UC 05.03.01
@@ -424,3 +534,10 @@ If failure,  Followe_Share denies the follow request |
 | Exceptions | 1.If there is no following habit
 ||2.System displays an error
 ||3.System returns to step 1 |
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
