@@ -149,7 +149,7 @@
 || 4.System add the photo |
 | Exceptions | 1.If there is oversize
 || 2.System displays an error |
-| Qualities |
+| Qualities | Make sure check the size
 | Constraints |
 | Includes |
 | Extends |
