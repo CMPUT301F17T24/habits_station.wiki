@@ -1,4 +1,4 @@
-# 2017,10.04 
+# 2017.10.04 
 ## Meeting Details: 
 
 1. Discuss the project requirements
