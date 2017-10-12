@@ -9,4 +9,4 @@
     * [Habit Following and Sharing](https://github.com/CMPUT301F17T24/habits_station/wiki/Habit-Following-and-Sharing)
     * [Geolocation and Maps](https://github.com/CMPUT301F17T24/habits_station/wiki/Geolocation-and-Maps)
     * [Offline Behavior](https://github.com/CMPUT301F17T24/habits_station/wiki/Offline-Behavior)
-    
+    * ["Wow" Factor](https://github.com/CMPUT301F17T24/habits_station/wiki/%22Wow%22-Factor)
