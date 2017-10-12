@@ -72,9 +72,9 @@
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name| Add new habit|
-| Participating Actors | People who wants manage Habits |
+| Participating Actors | People who wants manage habits |
 | Goal| Add a new habit|
-| Tigger | Click add |
+| Trigger | Click add |
 | Precondition | User know what habit is and habit’s detail| 
 | Postcondition | Append a habit into list and show up on screen |
 | Basic Flow | 1.user enter habit name 
@@ -84,7 +84,7 @@
 | Qualities |
 | Constraints |
 | Includes |
-| extends |
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -93,9 +93,9 @@
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | Show alarm |
-| Participating Actors | People who wants manage Habits|
-| Goal |show alarm in date format |
-| Tigger | The day comes |
+| Participating Actors | People who wants manage habits|
+| Goal |Show alarm in date format |
+| Trigger | The day comes |
 | Precondition | User already set a date |
 | Postcondition | Show alarm |
 | Basic Flow |1. Show alarm |
@@ -103,7 +103,7 @@
 | Qualities |
 | Constraints |
 | Includes |
-| extends |
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -112,9 +112,9 @@
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | View details  
-| Participating Actors | People who wants manage Habits |
+| Participating Actors | People who wants manage habits |
 | Goal | Show details of a habit |
-| Tigger | Click one habit |
+| Trigger | Click one habit |
 | Precondition | Habit exists |
 | Postcondition | A new detail page shows up |
 | Basic Flow | 1 click
@@ -123,7 +123,7 @@
 | Qualities |
 | Constraints |
 | Includes |
-| extends |
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -132,9 +132,9 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Edit detail |
-| Participating Actors | People who wants manage Habits |
+| Participating Actors | People who wants manage habits |
 | Goal | Details are updated |
-| Tigger | User click edit |
+| Trigger | User clicks edit |
 | Precondition | Habit exists |
 | Postcondition | Info has been updated |
 | Basic Flow | 1. Click
@@ -144,7 +144,7 @@
 | Qualities |
 | Constraints |
 | Includes |
-| extends |
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -154,9 +154,9 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Delete habit
-| Participating Actors | People who wants manage Habits
+| Participating Actors | People who wants manage habits
 | Goal | One habit has been deleted
-| Tigger | User click delete
+| Trigger | User click delete
 | Precondition | Habit exists
 | Postcondition | Habit Gone
 | Basic Flow | 1.User click delete
@@ -165,7 +165,7 @@
 | Qualities |
 | Constraints |
 | Includes |
-| extends |
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -174,18 +174,18 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Check schedule
-| Participating Actors | People who wants manage Habits
+| Participating Actors | People who wants manage habits
 | Goal | Check schedule 
-| Tigger | Click check schedule
+| Trigger | Click check schedule
 | Precondition | Already has habits and date
 | Postcondition | Schedule shows up
-| Basic Flow | 1.click schedule
+| Basic Flow | 1.Click schedule
 || 2. Schedule shows up
 | Exceptions |There is no habit
 | Qualities |
 | Constraints |
 | Includes |
-| extends |
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -194,9 +194,9 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Check habit type 
-| Participating Actors | People who wants manage Habits
+| Participating Actors | People who wants manage habits
 | Goal | Check what kind of habit 
-| Tigger | Click status of a habit in detail
+| Trigger | Click status of a habit in detail
 | Precondition | Habit exists
 | Postcondition | visual & statistical status show up
 | Basic Flow | 1 click detail of an habit
@@ -205,7 +205,7 @@
 | Qualities |
 | Constraints |
 | Includes |
-| extends |
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -220,9 +220,9 @@
 | Use Case Name | History list |
 | Participating Actors | Habit events |
 | Goal | Add a history list holds all old habits |
-| Tigger | Habit events uses a history list |
+| Trigger | Habit events uses a history list |
 | Precondition | Existing at least one habit event |
-| Postcondition | On Success,Add habit event into history list |
+| Postcondition | On Success, add habit event into history list |
 | Basic Flow | 1.System add habit event into list
 || 2.System shows the history list |
 | Exceptions | 1.If there is no available habit events
@@ -230,7 +230,7 @@
 | Qualities |
 | Constraints |
 | Includes |
-| extends |
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -241,9 +241,9 @@
 | Use Case Name | Comment |
 | Participating Actors | Habit events |
 | Goal | Add a comment to habit events |
-| Tigger | User click comment |
+| Trigger | User click comment |
 | Precondition | User click comment |
-| Postcondition | On Success,Add comment |
+| Postcondition | On Success, add comment |
 | Basic Flow | 1.System listen to the user click
 || 2.System shows the textview
 || 3.System add comment |
@@ -252,7 +252,7 @@
 | Qualities |
 | Constraints |
 | Includes |
-| extends |
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -265,7 +265,7 @@
 | Goal | Add a photo to habit events |
 | Tigger | User click photo |
 | Precondition | User click photo |
-| Postcondition | On Success,Add photo to habit |
+| Postcondition | On Success, add photo to habit |
 | Basic Flow | 1.System listen to the user click
 || 2.System let user choose the photo
 || 3.System add photo |
@@ -274,7 +274,7 @@
 | Qualities |
 | Constraints |
 | Includes |
-| extends |
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -285,7 +285,7 @@
 | Use Case Name | View detail |
 | Participating Actors | Habit events |
 | Goal | View details of habit events |
-| Tigger | User click habit events |
+| Trigger | User click habit events |
 | Precondition | User click habit event |
 | Postcondition | On Success,show details in view |
 | Basic Flow | 1.System listen to the user click
@@ -295,7 +295,7 @@
 | Qualities |
 | Constraints |
 | Includes |
-| extends |
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -307,7 +307,7 @@
 | Use Case Name | Edit detail |
 | Participating Actors | Habit events |
 | Goal | Edit detail of habit events |
-| Tigger | User click comment |
+| Trigger | User click comment |
 | Precondition | User click comment |
 | Postcondition | On Success, edit details |
 | Basic Flow | 1.System listen to the user click
@@ -319,7 +319,7 @@
 | Qualities |
 | Constraints |
 | Includes |
-| extends |
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -331,9 +331,9 @@
 | Use Case Name | Delete habit event |
 | Participating Actors | Habit events |
 | Goal | Delete a habit events |
-| Tigger | User click delete |
+| Trigger | User click delete |
 | Precondition | Exist a bait event |
-| Postcondition | On Success, Delete the habit event |
+| Postcondition | On Success, delete the habit event |
 | Basic Flow | 1.System listen to the user click
 || 2.System check the user eligibility of editing
 || 3.System delete the habit event |
@@ -342,7 +342,7 @@
 | Qualities |
 | Constraints |
 | Includes |
-| extends |
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -354,9 +354,9 @@
 | Use Case Name | Limit photo |
 | Participating Actors | Habit events |
 | Goal | Check a photo size |
-| Tigger | User add photo |
+| Trigger | User add photo |
 | Precondition | User add photo |
-| Postcondition | On Success,Add photo to habit |
+| Postcondition | On Success, add photo to habit |
 | Basic Flow | 1.System listen to the user click
 || 2.System let user choose the photo
 || 3.System check the size of photo
@@ -366,7 +366,7 @@
 | Qualities |
 | Constraints |
 | Includes |
-| extends |
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -382,19 +382,15 @@ Title | Sign up
 Primary Actor | User
 Goal | Form a new account for user
 Trigger | Click “sign up” button
-Precondition | new user or exist user wants a new account
+Precondition | New user or exist user wants a new account
 Postcondition | A new account with unique username for the user is created
 Basic Flow | 1.	User clicks the “create account” button on main page 
 ||2.	User enters a unique account name 
 ||3.	User clicks “sign up” button
 Exceptions | •	Duplicate account name
-| Qualities |
-| Constraints |
-| Includes |
-| extends |
-| Related Artifacts |
-| Notes |
-| Open Issues | 
+Related Use Cases
+Related User Stories
+Test Cases
 
 ### UC 03.02.01
 
@@ -410,14 +406,9 @@ Basic Flow | 1.	Sign in page displayed
 ||2.	User enters the username 
 ||3.	All habits of the user are displayed
 Exceptions | •	Can’t find the username
-| Qualities |
-| Constraints |
-| Includes |
-| extends |
-| Related Artifacts |
-| Notes |
-| Open Issues | 
-
+Related Use Cases
+Related User Stories
+Test Cases
 -------------------------------- 
 ### UC 04.01.01
 
@@ -433,13 +424,8 @@ Basic Flow | 1.	User login successfully.
 ||2.	The list of all habit history sorted by date and time, in reverse chronological order (most recent coming first) and displayed on the screen.
 Exceptions
 Related Use Cases | UC 04.02.01 & UC 04.03.01
-| Qualities |
-| Constraints |
-| Includes |
-| extends |
-| Related Artifacts |
-| Notes |
-| Open Issues | 
+Related User Stories
+Test Cases
 
 ### UC 04.02.01
 
@@ -456,13 +442,8 @@ Basic Flow | 1.	Click “Filter” button.
 ||3.	The habits of the type are displayed.
 Exceptions
 Related Use Cases | UC 04.01.01
-| Qualities |
-| Constraints |
-| Includes |
-| extends |
-| Related Artifacts |
-| Notes |
-| Open Issues | 
+Related User Stories
+Test Cases
 
 ### UC 04.03.01
 
@@ -479,14 +460,8 @@ Basic Flow | 1.	Click “Filter by Comment” button.
 ||3.	Display all habit history with a particular word in the comment.
 Exceptions
 Related Use Cases | UC 04.01.01
-| Qualities |
-| Constraints |
-| Includes |
-| extends |
-| Related Artifacts |
-| Notes |
-| Open Issues | 
-
+Related User Stories
+Test Cases
 -------------------------------- 
 ### UC 05.01.01
 | Title  | Description |
@@ -549,19 +524,100 @@ If failure,  Followe_Share denies the follow request |
 | Use Case Name | View habit list |
 | Participating Actors | Follow_Share |
 | Goal | Follow _Share shows the following users’ habit statuses (all/  partial / most recent) |
-| Tigger | Follow_Share chooses the search option |
+| Trigger | Follow_Share chooses the search option |
 | Precondition | Follow_Share knows the current user’s following habits |
 | Postcondition | On Success, Followe_Share shows the following users’ habit statuses (all/  partial / most recent) |
-| Basic Flow |1.System prompts Follow_User to do the next action
-||2.Follow_Share chooses: view
-||3.System shows the habit list,ordering by participant identifier then habit title. |
+| Basic Flow | 1.System prompts Follow_User to do the next action
+|| 2.Follow_Share chooses: view
+|| 3.System shows the habit list,ordering by participant identifier then habit title. |
 | Exceptions | 1.If there is no following habit
-||2.System displays an error
-||3.System returns to step 1 |
+|| 2.System displays an error
+|| 3.System returns to step 1 |
 | Qualities |
 | Constraints |
 | Includes |
-| extends |
+| Extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
+
+## Geolocation and Maps
+### US 06.01.01
+| Title  | Description |
+| ------------- | ------------- | 
+| Use Case Name | Add current location |
+| Participating Actors | People who wants manage habits |
+| Goal | Add current location to a habit |
+| Trigger | When adding a habit, select display current location |
+| Precondition | User has function "current location" enabled in their device | 
+| Postcondition | Append current location to a habit and display it |
+| Basic Flow | 1.Upon creating a habit, select display current location |
+| Exceptions | 1.The function "current location" is disabled in user's device
+|| 2.Add habit is failed (see add new habit) |
+| Qualities |
+| Constraints |
+| Includes |
+| Extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
+
+### US 06.02.01
+| Title  | Description |
+| ------------- | ------------- | 
+| Use Case Name | View map (from filtered history) |
+| Participating Actors | People who wants manage habits |
+| Goal | To view locations of filtered habits |
+| Trigger | User selects view map (from filtered history) |
+| Precondition | User has at least one filtered habit in history | 
+| Postcondition | Display map from filtered history |
+| Basic Flow | 1.User clicks on view filtered history 
+|| 2.Select display map |
+| Exceptions | 
+| Qualities |
+| Constraints |
+| Includes |
+| Extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
+
+### US 06.03.01
+| Title  | Description |
+| ------------- | ------------- | 
+| Use Case Name | View map of recent events (from follows) |
+| Participating Actors | People who wants manage habits |
+| Goal | To view the locations of recent events from follows |
+| Trigger | User selects view map (from follows) |
+| Precondition | User has at least one follow | 
+| Postcondition | Display a map of recent events from follows |
+| Basic Flow | 1.User clicks on view follows
+|| 2.Select display map of recent events |
+| Exceptions |
+| Qualities |
+| Constraints |
+| Includes |
+| Extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
+
+### US 06.04.01
+| Title  | Description |
+| ------------- | ------------- | 
+| Use Case Name | Highlight habit |
+| Participating Actors | People who wants manage habits |
+| Goal | To highlight habits from self and from follows within 5km |
+| Trigger | User selects highlight nearby habits |
+| Precondition | User has function "current location" enabled in their device | 
+| Postcondition | Habits within 5km from self and follows are highlighted on a map |
+| Basic Flow | 1.View map 
+|| 2.Select highlight nearby habits |
+| Exceptions | 1.The function "current location" is disabled in user's device |
+| Qualities |
+| Constraints |
+| Includes |
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
