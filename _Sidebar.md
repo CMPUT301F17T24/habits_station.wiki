@@ -11,3 +11,4 @@
     * [Offline Behavior](https://github.com/CMPUT301F17T24/habits_station/wiki/Offline-Behavior)
     * ["Wow" Factor](https://github.com/CMPUT301F17T24/habits_station/wiki/%22Wow%22-Factor)
 * [User Interface and Storyboard](https://github.com/CMPUT301F17T24/habits_station/wiki/User-Interface-and-Storyboard)
+* [Glossary](https://github.com/CMPUT301F17T24/habits_station/wiki/Glossary)
