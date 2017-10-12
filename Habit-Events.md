@@ -13,7 +13,7 @@
 || 2.System shows the history list |
 | Exceptions | 1.If there is no available habit events
 || 2.System displays an message| 
-| Qualities |
+| Qualities | Show list in 2 sec
 | Constraints |
 | Includes |
 | Extends |
@@ -35,10 +35,10 @@
 || 3.System add comment |
 | Exceptions | 1.If there is input invalid
 || 2.System displays an message |
-| Qualities |
-| Constraints |
+| Qualities | Show text in good shape, no missing character 
+| Constraints | Length
 | Includes |
-| Extends |
+| Extends | User case 02.05.01 
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -57,9 +57,9 @@
 || 3.System add photo |
 | Exceptions | 1.If there is oversize
 || 2.System displays an error |
-| Qualities |
-| Constraints |
-| Includes |
+| Qualities | Show photo, with no crop or distorsion
+| Constraints | Size
+| Includes | 
 | Extends |
 | Related Artifacts |
 | Notes |
@@ -156,5 +156,4 @@
 | Related Artifacts |
 | Notes |
 | Open Issues | 
-
 
