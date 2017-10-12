@@ -36,7 +36,7 @@
 | Exceptions | 1.If there is input invalid
 || 2.System displays an message |
 | Qualities | Show text in good shape, no missing character 
-| Constraints | Length
+| Constraints | Length of comment 
 | Includes |
 | Extends | User case 02.05.01 
 | Related Artifacts |
@@ -58,7 +58,7 @@
 | Exceptions | 1.If there is oversize
 || 2.System displays an error |
 | Qualities | Show photo, with no crop or distorsion
-| Constraints | Size
+| Constraints | Size of photo does not go over the limit
 | Includes | 
 | Extends |
 | Related Artifacts |
@@ -78,7 +78,7 @@
 || 2.System shows the detail view |
 | Exceptions | 1.If nothing to show
 || 2.System do not response |
-| Qualities |
+| Qualities | Show details within 2 sec, no missing information
 | Constraints |
 | Includes |
 | Extends |
@@ -156,4 +156,3 @@
 | Related Artifacts |
 | Notes |
 | Open Issues | 
-
