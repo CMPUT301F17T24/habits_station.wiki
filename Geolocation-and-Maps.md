@@ -1,7 +1,4 @@
-# Geolocation and Maps
 
-
-## Geolocation and Maps
 ### US 06.01.01
 | Title  | Description |
 | ------------- | ------------- | 
