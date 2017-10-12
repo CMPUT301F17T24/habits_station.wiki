@@ -7,4 +7,5 @@
     * [Profile](https://github.com/CMPUT301F17T24/habits_station/wiki/Profile)
     * [Filter Habit History](https://github.com/CMPUT301F17T24/habits_station/wiki/Filter-Habit-History)
     * [Habit Following and Sharing](https://github.com/CMPUT301F17T24/habits_station/wiki/Habit-Following-and-Sharing)
+    * [Geolocation and Maps](https://github.com/CMPUT301F17T24/habits_station/wiki/Geolocation-and-Maps)
     
