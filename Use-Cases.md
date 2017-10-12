@@ -290,7 +290,9 @@ Goal | Form a new account for user
 Trigger | Click “sign up” button
 Precondition | new user or exist user wants a new account
 Postcondition | A new account with unique username for the user is created
-Basic Flow | 1.	User clicks the “create account” button on main page 2.	User enters a unique account name 3.	User clicks “sign up” button
+Basic Flow | 1.	User clicks the “create account” button on main page 
+||2.	User enters a unique account name 
+||3.	User clicks “sign up” button
 Exceptions | •	Duplicate account name
 Related Use Cases
 Related User Stories
@@ -306,7 +308,9 @@ Goal | Sign in a user’s account
 Trigger | Click the “sign in” button
 Precondition | User has an associated account
 Postcondition | Main page of all the corresponding habits displayed
-Basic Flow | 1.	Sign in page displayed 2.	User enters the username 3.	All habits of the user are displayed
+Basic Flow | 1.	Sign in page displayed 
+||2.	User enters the username 
+||3.	All habits of the user are displayed
 Exceptions | •	Can’t find the username
 Related Use Cases
 Related User Stories
@@ -319,10 +323,11 @@ Test Cases
 Title | Sort habits in reverse chronological order
 Primary Actor | User
 Goal | View all habit history list in chronological order.
-Trigger | After user log in successfully
+Trigger | After user login successfully
 Precondition | User has an associated account with number of habits
 Postcondition | All habit history list will be displayed chronological order.
-Basic Flow | 1.	User log in successfully. 2.	The list of all habit history sorted by date and time, in reverse chronological order (most recent coming first) and displayed on the screen.
+Basic Flow | 1.	User login successfully. 
+||2.	The list of all habit history sorted by date and time, in reverse chronological order (most recent coming first) and displayed on the screen.
 Exceptions
 Related Use Cases | UC 04.02.01 & UC 04.03.01
 Related User Stories
@@ -338,7 +343,9 @@ Goal | Filter the habits with a type
 Trigger | Select a type keyword
 Precondition | User wants to view the habit history under a specific type.
 Postcondition | Habits under that type are displayed.
-Basic Flow | 1.	Click “Filter” button. 2.	Choose a type keyword. 3.	The habits of the type are displayed.
+Basic Flow | 1.	Click “Filter” button. 
+||2.	Choose a type keyword. 
+||3.	The habits of the type are displayed.
 Exceptions
 Related Use Cases | UC 04.01.01
 Related User Stories
@@ -354,7 +361,9 @@ Goal | Filter all habits with a particular word in the text of comment.
 Trigger | Select “Filter by Comment”.
 Precondition | User wants to view the habit history list with a particular word.
 Postcondition | Habit history list with a particular word in the comment will be displayed.
-Basic Flow | 1.	Click “Filter by Comment” button. 2.	Enter the word 3.	Display all habit history with a particular word in the comment.
+Basic Flow | 1.	Click “Filter by Comment” button. 
+||2.	Enter the word 
+||3.	Display all habit history with a particular word in the comment.
 Exceptions
 Related Use Cases | UC 04.01.01
 Related User Stories
