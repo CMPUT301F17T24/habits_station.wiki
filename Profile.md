@@ -14,9 +14,6 @@ Basic Flow | 1.	User clicks the “create account” button on main page
 ||2.	User enters a unique account name 
 ||3.	User clicks “sign up” button
 Exceptions | •	Duplicate account name
-Related Use Cases
-Related User Stories
-Test Cases
 | Qualities |
 | Constraints |
 | Includes |
@@ -39,9 +36,6 @@ Basic Flow | 1.	Sign in page displayed
 ||2.	User enters the username 
 ||3.	All habits of the user are displayed
 Exceptions | •	Can’t find the username
-Related Use Cases
-Related User Stories
-Test Cases
 | Qualities |
 | Constraints |
 | Includes |
