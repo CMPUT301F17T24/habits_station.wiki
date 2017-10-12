@@ -17,6 +17,13 @@ Exceptions | •	Duplicate account name
 Related Use Cases
 Related User Stories
 Test Cases
+| Qualities |
+| Constraints |
+| Includes |
+| Extends | add habit, edit habit, view detail|
+| Related Artifacts |
+| Notes |
+| Open Issues | 
 
 ### UC 03.02.01
 
@@ -35,3 +42,10 @@ Exceptions | •	Can’t find the username
 Related Use Cases
 Related User Stories
 Test Cases
+| Qualities |
+| Constraints |
+| Includes |
+| Extends | add habit, edit habit, view detail|
+| Related Artifacts |
+| Notes |
+| Open Issues | 
