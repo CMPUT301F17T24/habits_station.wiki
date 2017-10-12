@@ -388,9 +388,13 @@ Basic Flow | 1.	User clicks the “create account” button on main page
 ||2.	User enters a unique account name 
 ||3.	User clicks “sign up” button
 Exceptions | •	Duplicate account name
-Related Use Cases
-Related User Stories
-Test Cases
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
 
 ### UC 03.02.01
 
@@ -406,9 +410,14 @@ Basic Flow | 1.	Sign in page displayed
 ||2.	User enters the username 
 ||3.	All habits of the user are displayed
 Exceptions | •	Can’t find the username
-Related Use Cases
-Related User Stories
-Test Cases
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
+
 -------------------------------- 
 ### UC 04.01.01
 
@@ -424,8 +433,13 @@ Basic Flow | 1.	User login successfully.
 ||2.	The list of all habit history sorted by date and time, in reverse chronological order (most recent coming first) and displayed on the screen.
 Exceptions
 Related Use Cases | UC 04.02.01 & UC 04.03.01
-Related User Stories
-Test Cases
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
 
 ### UC 04.02.01
 
@@ -442,8 +456,13 @@ Basic Flow | 1.	Click “Filter” button.
 ||3.	The habits of the type are displayed.
 Exceptions
 Related Use Cases | UC 04.01.01
-Related User Stories
-Test Cases
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
 
 ### UC 04.03.01
 
@@ -460,8 +479,14 @@ Basic Flow | 1.	Click “Filter by Comment” button.
 ||3.	Display all habit history with a particular word in the comment.
 Exceptions
 Related Use Cases | UC 04.01.01
-Related User Stories
-Test Cases
+| Qualities |
+| Constraints |
+| Includes |
+| extends |
+| Related Artifacts |
+| Notes |
+| Open Issues | 
+
 -------------------------------- 
 ### UC 05.01.01
 | Title  | Description |
