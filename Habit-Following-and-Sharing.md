@@ -19,10 +19,10 @@ If failure,  Followe_Share denies the follow request |
 | Exceptions |1.If there is no matching habit
 ||2.System displays an error
 ||3.System returns to step 1  |
-| Qualities |
-| Constraints |
+| Qualities | System responds in 2 seconds
+| Constraints | ask for other's permission
 | Includes |
-| extends |
+| extends | habit
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -46,10 +46,10 @@ If failure,  Followe_Share denies the follow request |
 | Exceptions | 1.If there is no matching habit
 || 2.System displays an error
 || 3.System returns to step 1 |
-| Qualities |
-| Constraints |
+| Qualities | System responds in 2 seconds
+| Constraints |  ask for my permission
 | Includes |
-| extends |
+| extends | habit 
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -70,10 +70,10 @@ If failure,  Followe_Share denies the follow request |
 | Exceptions | 1.If there is no following habit
 || 2.System displays an error
 || 3.System returns to step 1 |
-| Qualities |
-| Constraints |
+| Qualities | System responds in 2 seconds
+| Constraints |   the habits are followed by the user
 | Includes |
-| Extends |
+| Extends | habit
 | Related Artifacts |
 | Notes |
 | Open Issues | 
