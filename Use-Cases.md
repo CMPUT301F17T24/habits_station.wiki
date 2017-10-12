@@ -164,7 +164,7 @@
 | Basic Flow | 1.User click delete
 || 2.User confirm|
 | Exceptions |
-| Qualities |
+| Qualities |this habit wont show on habit list after deleted it
 | Constraints |
 | Includes |
 | Extends |
@@ -176,7 +176,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Check schedule
-| Participating Actors | People who wants manage habits
+| Participating Actors | People who want to manage habits
 | Goal | Check schedule 
 | Trigger | Click check schedule
 | Precondition | Already has habits and date
@@ -187,7 +187,7 @@
 | Qualities |
 | Constraints |
 | Includes |
-| Extends |
+| Extends |view details
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -195,19 +195,19 @@
 ### US 01.08.01
 | Title  | Description |
 | ------------- | ------------- |
-| Use Case Name | Check habit type 
-| Participating Actors | People who wants manage habits
+| Use Case Name | Check stats
+| Participating Actors | People who want to manage habits
 | Goal | Check what kind of habit 
 | Trigger | Click status of a habit in detail
 | Precondition | Habit exists
 | Postcondition | visual & statistical status show up
-| Basic Flow | 1 click detail of an habit
+| Basic Flow | 1 click detail of a habit
 ||2. Click status
-| Exceptions |
-| Qualities |
+| Exceptions | habit not exist
+| Qualities | one graph and stats show up
 | Constraints |
 | Includes |
-| Extends |
+| Extends | view details
 | Related Artifacts |
 | Notes |
 | Open Issues | 
