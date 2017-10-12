@@ -1,5 +1,4 @@
 # 2017.10.11
-
 # Meeting Details
 1. Check the progress of each member.
 2. Solve unclear questions from team members.
