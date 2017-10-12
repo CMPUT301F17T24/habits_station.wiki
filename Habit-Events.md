@@ -102,7 +102,7 @@
 || 4.System update the details |
 | Exceptions | 1.If user do not have permit to edit
 || 2.System displays an message |
-| Qualities |
+| Qualities | Check exceptions, show editing activity in 2 sec
 | Constraints |
 | Includes |
 | Extends |
@@ -125,8 +125,8 @@
 || 3.System delete the habit event |
 | Exceptions | 1.If user do not have permit to delete
 || 2.System displays an message |
-| Qualities |
-| Constraints |
+| Qualities | Check exceptions, update correct details
+| Constraints | If add photo, make sure the size is limited. Similarly, if edit text, make sure the not over length
 | Includes |
 | Extends |
 | Related Artifacts |
