@@ -60,7 +60,7 @@
 | Qualities | Show photo, with no crop or distorsion
 | Constraints | Size of photo does not go over the limit
 | Includes | 
-| Extends |
+| Extends | User case 02.05.01 
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -80,7 +80,7 @@
 || 2.System do not response |
 | Qualities | Show details within 2 sec, no missing information
 | Constraints |
-| Includes |
+| Includes | User case 02.05.01 
 | Extends |
 | Related Artifacts |
 | Notes |
@@ -104,8 +104,8 @@
 || 2.System displays an message |
 | Qualities | Check exceptions, show editing activity in 2 sec
 | Constraints |
-| Includes |
-| Extends |
+| Includes | 
+| Extends | US 02.04.01
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -128,7 +128,7 @@
 | Qualities | Check exceptions, update correct details
 | Constraints | If add photo, make sure the size is limited. Similarly, if edit text, make sure the not over length
 | Includes |
-| Extends |
+| Extends | User case 02.05.01 
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -152,7 +152,7 @@
 | Qualities | Make sure check the size
 | Constraints |
 | Includes |
-| Extends |
+| Extends | User case 02.05.01 
 | Related Artifacts |
 | Notes |
 | Open Issues | 
