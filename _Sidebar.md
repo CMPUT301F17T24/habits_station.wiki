@@ -5,4 +5,4 @@
     * [Habits](https://github.com/CMPUT301F17T24/habits_station/wiki/Habits)
     * [Habit events](https://github.com/CMPUT301F17T24/habits_station/wiki/Habit-Events)
     * [Profile](https://github.com/CMPUT301F17T24/habits_station/wiki/Profile)
-    
+    * [Filter Habit History](https://github.com/CMPUT301F17T24/habits_station/wiki/Filter-Habit-History)
