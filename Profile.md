@@ -20,7 +20,7 @@ Test Cases
 | Qualities |
 | Constraints |
 | Includes |
-| Extends | add habit, edit habit, view detail|
+| Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -45,7 +45,7 @@ Test Cases
 | Qualities |
 | Constraints |
 | Includes |
-| Extends | add habit, edit habit, view detail|
+| Extends | 
 | Related Artifacts |
 | Notes |
 | Open Issues | 
