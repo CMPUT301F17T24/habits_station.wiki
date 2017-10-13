@@ -34,6 +34,8 @@
 | Register | Where users create a new account along with a username and password |
 | Home | The page right after user successfully login. Users can do a list of actions related to habits. |
 | Map | Where a map is displayed. Users can view their current location, recent events within range, habits from follows, and filtered habits. |
+| Statistic | Where user can see numerical result on how they are following a habit |
+| History | Where users can view a list of past habits or filtered habits |
 | Add | Where a user can create a new habit |
 | Edit | Where a user can make changes to an existing habit |
 | Friend | Where a user can follow other app users |
@@ -41,4 +43,7 @@
 ## Function and Activities
 | Item | Definition |
 | ------------- | ------------- |
-|  |  |
+| Follow | A relationship between users. Users could see recent events of other users they follow. |
+| Being Follow | Users can know who added you into their follows list |
+| Friend | If two users follow each other, they are added into each other's friend list |
+| Local Change | User can still edit their habit events without internet connection |
