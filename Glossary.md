@@ -17,7 +17,7 @@
 ## Technical Terms
 | Item | Definition |
 | ------------- | ------------- |
-| Use Case | The tasks users want to perform, also referred as functions |
+| Use Case | The tasks users want to perform, also referred as functions                                                |
 | User Story | The descriptions of users' needs and what can users do with the application |
 | Device | User's Android device, in the form of phone or emulator(virtual phone) |
 | Click/Tap | User selects a button by touching it to perform furthur tasks |
