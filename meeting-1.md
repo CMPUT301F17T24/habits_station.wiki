@@ -9,7 +9,7 @@
 
       Yaozhi : Habits
 
-      Yuan feng : Habit Events
+      Yuan Feng : Habit Events
 
       Xinran Tie : Profile & Filter Habit History
 
