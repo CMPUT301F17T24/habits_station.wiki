@@ -11,7 +11,7 @@
 
 *    01.05.01  Delete habit
 
-*    01.06.01 len(habit_title) <= 20 && len(habit_reason) <= 30
+*    01.06.01 habit length limit
 
 *    01.07.01	Check schedule                             
 
@@ -61,7 +61,7 @@
 *    06.04.01 highlight_habit(from mine or follows within 5km)
 
 ## Offline Behavior
-*    07.01.01	add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
+*    07.01.01	Offline behavior
 
 
 ## "Wow" Factor
