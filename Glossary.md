@@ -47,3 +47,4 @@
 | Being Follow | Users can know who added you into their follows list |
 | Friend | If two users follow each other, they are added into each other's friend list |
 | Local Change | User can still edit their habit events without internet connection |
+| Alarm | Used to notify the user if bad practice of habits are happening |
