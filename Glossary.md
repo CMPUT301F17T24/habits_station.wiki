@@ -23,4 +23,22 @@
 | Click/Tap | User selects a button by touching it to perform furthur tasks |
 | Button | Where users can touch to perform furthur tasks |
 | Checkbox | Where users can enable or disable a certain function |
+| Inputbox | Where users can enter words |
+
+## Pages
+| Item | Definition |
+| ------------- | ------------- |
+| Page | The view displayed on the screen |
+| Subpage | A branch of a page leading to another view |
+| Login | Where users enter their username and password. Upon successfully login by clicking "Login" button, user will be directed to the home page. Upon clicking "Register" button, user will be directed to the register page. |
+| Register | Where users create a new account along with a username and password |
+| Home | The page right after user successfully login. Users can do a list of actions related to habits. |
+| Map | Where a map is displayed. Users can view their current location, recent events within range, habits from follows, and filtered habits. |
+| Add | Where a user can create a new habit |
+| Edit | Where a user can make changes to an existing habit |
+| Friend | Where a user can follow other app users |
+
+## Function and Activities
+| Item | Definition |
+| ------------- | ------------- |
 |  |  |
