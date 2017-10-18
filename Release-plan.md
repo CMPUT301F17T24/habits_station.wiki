@@ -46,7 +46,7 @@ Release plan
 ## Nov. 20, 2017
 1. Filter the user’s habit history
    *   given type
-   *    given comment
+   *   given comment
 2. View habit list
    *  View list of habit status of all the participants I am granted to follow
    * ordered by the user’s identifier then habit title
@@ -55,11 +55,11 @@ Release plan
  
  
 ## Nov. 27, 2017
-See the map of recent habit events from the user’s following
-2.     Detect the habit event of a user or his/her following users within 5 km of his/her current location
-3.     Highlight habit events found from above
+1. See the map of recent habit events from the user’s following
+2. Detect the habit event of a user or his/her following users within 5 km of his/her current location
+3. Highlight habit events found from above
  
 ## Dec. 4, 2017 (PART 5 DUE)
-1.     Complete WOW factor
-2.     Fix previous bugs
+1. Complete WOW factor
+2. Fix previous bugs
  
