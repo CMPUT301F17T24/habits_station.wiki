@@ -21,44 +21,37 @@ Release plan
     *   Check schedule
  
 ## Nov.  7, 2017
-1.     Add photo (optional)
-1)    under 65536 bytes
-2.     show alarm
-  A visual indicator for the progress
-3.     Add history list
-1)    add a habit event to user’s habit history when I have done a habit as planned
-4.     Sort the user’s habit history in reverse chronological order
+1. Add photo (optional)
+    *    under 65536 bytes
+2. show alarm
+    *  A visual indicator for the progress
+3. Add history list
+    *  add a habit event to user’s habit history when I have done a habit as planned
+4. Sort the user’s habit history in reverse chronological order
  
  
 ## Nov. 13, 2017 (PART 4 DUE)
-Add, edit or delete a habit offline
-2.     Follow other’s habits
-1)    All
-2)    Partial
-3)    Most recent
-3.     Follow the user’s habits
-1)    All
-2)    Partial
-3)    Most recent
- 
- 
- 
- 
- 
- 
- 
+1. Add, edit or delete a habit offline
+2. Follow other’s habits
+   *   All
+   *   Partial
+   *   Most recent
+3. Follow the user’s habits
+   *   All
+   *   Partial
+   *   Most recent
  
  
  
 ## Nov. 20, 2017
-1.     Filter the user’s habit history
-1)    given type
-2)    given comment
-2.     View habit list
-1)    View list of habit status of all the participants I am granted to follow
-2)    ordered by the user’s identifier then habit title
-Add current location (optional)
-See the map of the user’s habit events
+1. Filter the user’s habit history
+   *   given type
+   *    given comment
+2. View habit list
+   *  View list of habit status of all the participants I am granted to follow
+   * ordered by the user’s identifier then habit title
+3. Add current location (optional)
+4. See the map of the user’s habit events
  
  
 ## Nov. 27, 2017
