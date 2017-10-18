@@ -1,67 +1,72 @@
 Release plan
 
 ## Oct. 23, 2017 (PART 3 DUE)
-
-1. Design unit test for functions
-
+1. Unit test
 2. Basic model structure decided
-
 3. UML graph of most important anticipated class
-
-4. Draw all UI in Android Studio with buttons, text view,  and list view elements named.
-
-## Nov. 13, 2017 (PART 4 DUE)
-
-1. Create account
-
-2. Log in
-
-3. Add a habit event
-
-4. Edit a habit event
-
-5. Delete a habit event
-
-6. View a habit event
-
-7. Constraint habit name and comment be at most 20 words
-
-8. Constraint habit reson be at most 30 words
-
-9. Show the list of habits needed to be fulfilled in the day
-
-10. A visual indicator for the progress of a habit being implemented
-
-11. Optional image can be attached (under 65536 bytes)
-
-12. Sort the habit in reverse chronological order
-
-13. Filter the habit based on the type or comment given
-
-14. Add, edit or delete a habit offline
-
-
-## Dec. 4, 2017 (PART 5 DUE)
-
-1. User can be uniquely identifiable
-
-2. One user can follow another user’s status of all their habits
  
-3. One user can follow each of another user’s habit
-
-4. One user can follow the most recent event of another user’s every habit
-
-5. One user can follow another successfully
-
-6. View all the following users’ statuses as a list ordered by the user’s identifier then habit title
-
-7. Optionally attach the current location of the user
-
-8. See the map of habit events that is filtered by one user
-
-9. See the map of recent habit events from the user’s following
-
-10. Detect the habit event of a user or his/her following users within 5 km of his/her current location
-
-11. Highlight habit events found from above
-
+## Nov. 1, 2017
+1. Create account (Sign up)
+    *  User can be uniquely identifiable
+2. Sign in
+3. Add a habit event with constrains
+    *  habit name and comment be at most 20 words
+    *  habit reason be at most 30 words
+4. Edit a habit event
+    *    habit name and comment be at most 20 words
+    *    habit reason be at most 30 words
+5. Delete a habit event
+6. View a habit event
+    *   Check habit type
+    *   Check schedule
+ 
+## Nov.  7, 2017
+1.     Add photo (optional)
+1)    under 65536 bytes
+2.     show alarm
+  A visual indicator for the progress
+3.     Add history list
+1)    add a habit event to user’s habit history when I have done a habit as planned
+4.     Sort the user’s habit history in reverse chronological order
+ 
+ 
+## Nov. 13, 2017 (PART 4 DUE)
+Add, edit or delete a habit offline
+2.     Follow other’s habits
+1)    All
+2)    Partial
+3)    Most recent
+3.     Follow the user’s habits
+1)    All
+2)    Partial
+3)    Most recent
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+## Nov. 20, 2017
+1.     Filter the user’s habit history
+1)    given type
+2)    given comment
+2.     View habit list
+1)    View list of habit status of all the participants I am granted to follow
+2)    ordered by the user’s identifier then habit title
+Add current location (optional)
+See the map of the user’s habit events
+ 
+ 
+## Nov. 27, 2017
+See the map of recent habit events from the user’s following
+2.     Detect the habit event of a user or his/her following users within 5 km of his/her current location
+3.     Highlight habit events found from above
+ 
+## Dec. 4, 2017 (PART 5 DUE)
+1.     Complete WOW factor
+2.     Fix previous bugs
+ 
