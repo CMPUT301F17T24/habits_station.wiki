@@ -28,38 +28,40 @@ Release plan
 3. Add history list
     *  add a habit event to user’s habit history when I have done a habit as planned
 4. Sort the user’s habit history in reverse chronological order
+5. Filter the user’s habit history
+   *   given type
+   *   given comment
  
  
 ## Nov. 13, 2017 (PART 4 DUE)
 1. Add, edit or delete a habit offline
-2. Follow other’s habits
-   *   All
-   *   Partial
-   *   Most recent
-3. Follow the user’s habits
-   *   All
-   *   Partial
-   *   Most recent
+
  
  
  
 ## Nov. 20, 2017
-1. Filter the user’s habit history
-   *   given type
-   *   given comment
-2. View habit list
+1. Follow other’s habits
+   *   All
+   *   Partial
+   *   Most recent
+2. Follow the user’s habits
+   *   All
+   *   Partial
+   *   Most recent
+3. View habit list
    *  View list of habit status of all the participants I am granted to follow
    * ordered by the user’s identifier then habit title
-3. Add current location (optional)
-4. See the map of the user’s habit events
  
  
 ## Nov. 27, 2017
-1. See the map of recent habit events from the user’s following
-2. Detect the habit event of a user or his/her following users within 5 km of his/her current location
-3. Highlight habit events found from above
+1. Add current location (optional)
+2. See the map of the user’s habit events
+3. See the map of recent habit events from the user’s following
+
  
 ## Dec. 4, 2017 (PART 5 DUE)
-1. Complete WOW factor
-2. Fix previous bugs
+1. Detect the habit event of a user or his/her following users within 5 km of his/her current location
+2. Highlight habit events found from above
+3. Complete WOW factor
+4. Fix previous bugs
  
