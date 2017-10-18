@@ -25,17 +25,17 @@ Release plan
     *    under 65536 bytes
 2. show alarm
     *  A visual indicator for the progress
-3. Add history list
+3. Add, edit or delete a habit offline
+
+ 
+## Nov. 13, 2017 (PART 4 DUE)
+1. Add history list
     *  add a habit event to user’s habit history when I have done a habit as planned
-4. Sort the user’s habit history in reverse chronological order
-5. Filter the user’s habit history
+2. Sort the user’s habit history in reverse chronological order
+3. Filter the user’s habit history
    *   given type
    *   given comment
  
- 
-## Nov. 13, 2017 (PART 4 DUE)
-1. Add, edit or delete a habit offline
-
  
  
  
