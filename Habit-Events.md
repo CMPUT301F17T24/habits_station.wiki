@@ -1,6 +1,6 @@
 # Habit Events
 
-### US 02.01.01
+### US 2.1.1
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | History list |
@@ -21,7 +21,7 @@
 | Notes |
 | Open Issues | 
 
-### US 02.02.01
+### US 2.2.1
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Comment |
@@ -43,7 +43,7 @@
 | Notes |
 | Open Issues | 
 
-### US 02.03.01
+### US 2.3.1
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Add photo |
@@ -60,12 +60,12 @@
 | Qualities | Show photo, with no crop or distorsion
 | Constraints | Size of photo does not go over the limit
 | Includes | 
-| Extends | User case 02.05.01 
+| Extends | User case 2.5.1 
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
-### US 02.04.01
+### US 2.4.1
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | View detail |
@@ -80,14 +80,14 @@
 || 2.System do not response |
 | Qualities | Show details within 2 sec, no missing information
 | Constraints |
-| Includes | User case 02.05.01 
+| Includes | User case 2.5.1 
 | Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
 
-### US 02.05.01
+### US 2.5.1
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Edit detail |
@@ -105,13 +105,13 @@
 | Qualities | Check exceptions, show editing activity in 2 sec
 | Constraints |
 | Includes | 
-| Extends | US 02.04.01
+| Extends | US 2.4.1
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
 
-### US 02.06.01
+### US 2.6.1
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Delete habit event |
@@ -128,13 +128,13 @@
 | Qualities | Check exceptions, update correct details
 | Constraints | If add photo, make sure the size is limited. Similarly, if edit text, make sure the not over length
 | Includes |
-| Extends | User case 02.05.01 
+| Extends | User case 2.5.1 
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
 
-### US 02.07.01
+### US 2.7.1
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Limit photo |
@@ -152,7 +152,7 @@
 | Qualities | Make sure check the size
 | Constraints |
 | Includes |
-| Extends | User case 02.05.01 
+| Extends | User case 2.5.1 
 | Related Artifacts |
 | Notes |
 | Open Issues | 
