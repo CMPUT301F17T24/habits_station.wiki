@@ -39,21 +39,15 @@ Release plan
  
  
 ## Nov. 20, 2017
-1. Follow other’s habits
-   *   All
-   *   Partial
-   *   Most recent
-2. Follow the user’s habits
-   *   All
-   *   Partial
-   *   Most recent
+1. Follow other’s habit events
+2. Follow the user’s habit events
 3. View habit list
    *  View list of habit status of all the participants I am granted to follow
    * ordered by the user’s identifier then habit title
  
  
 ## Nov. 27, 2017
-1. Add current location (optional)
+1. Add current location to event(optional)
 2. See the map of the user’s habit events
 3. See the map of recent habit events from the user’s following
 
