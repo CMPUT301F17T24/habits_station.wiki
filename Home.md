@@ -10,3 +10,5 @@ Welcome to the habits_station wiki!
 
 4. [Release plan](https://github.com/CMPUT301F17T24/habits_station/wiki/Release-plan)
 
+5. [UML Diagram](https://github.com/CMPUT301F17T24/habits_station/wiki/UML-Diagram)
+
