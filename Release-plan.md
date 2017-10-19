@@ -9,22 +9,21 @@ Release plan
 1. Create account (Sign up)
     *  User can be uniquely identifiable
 2. Sign in
-3. Add a habit event with constrains
-    *  habit name and comment be at most 20 words
+3. Add and edit/delete a habit with constrains
+    *  habit name be at most 20 words
     *  habit reason be at most 30 words
-4. Edit a habit event
-    *    habit name and comment be at most 20 words
-    *    habit reason be at most 30 words
-5. Delete a habit event
-6. View a habit event
-    *   Check habit type
-    *   Check schedule
+4. View the statistical habit status indicator of a habit
+
+5. Add and edit/delete a habit event with constrains 
+    *    event name and comment be at most 20 words
+    *    event reason be at most 30 words   
  
 ## Nov.  7, 2017
-1. Add photo (optional)
+1. View a habit event
+    *   Check habit type
+    *   Check schedule
+2. Add photo to event(optional)
     *    under 65536 bytes
-2. show alarm
-    *  A visual indicator for the progress
 3. Add, edit or delete a habit offline
 
  
