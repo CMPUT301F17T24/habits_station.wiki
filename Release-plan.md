@@ -12,9 +12,9 @@ Release plan
 3. Add and edit/delete a habit with constrains
     *  habit name be at most 20 words
     *  habit reason be at most 30 words
-4. View the statistical habit status indicator of a habit
-
-5. Add and edit/delete a habit event with constrains 
+4. View a habit details
+5. View the statistical habit status indicator of a habit
+6. Add and edit/delete a habit event with constrains 
     *    event name and comment be at most 20 words
     *    event reason be at most 30 words   
  
