@@ -1,67 +1,67 @@
 # **UC Menu**
 
 ## Habits
-* 01.01.01 Add new habit
+* 1.1.1 Add new habit
 
-*    01.02.01 Show alarm		                              
+*    1.2.1 Show alarm		                              
 
-*    01.03.01 view details
+*    1.3.1 view details
 
-*    01.04.01  Edit detail 
+*    1.4.1  Edit detail 
 
-*    01.05.01  Delete habit
+*    1.5.1  Delete habit
 
-*    01.06.01 habit length limit
+*    1.6.1 habit length limit
 
-*    01.07.01	Check schedule                             
+*    1.7.1	Check schedule                             
 
-*    01.08.01 Check habit type 	                      		
+*    1.8.1 Check habit type 	                      		
 
 ## Habit Events
-*    02.01.01 Add history list 
+*    2.1.1 Add history list 
 
-*    02.02.01 Add comment
+*    2.2.1 Add comment
 
-*    02.03.01 Add photo
+*    2.3.1 Add photo
 
-*    02.04.01 View detail
+*    2.4.1 View detail
 
-*    02.05.01 Edit detail
+*    2.5.1 Edit detail
 
-*    02.06.01 Delete habit event 
+*    2.6.1 Delete habit event 
 
-*    02.07.01 Limit photo
+*    2.7.1 Limit photo
 
 ## Profile
-*    03.01.01 Sign up.
+*    3.1.1 Sign up.
 
-*    03.02.01 Sign in.
+*    3.2.1 Sign in.
 
 ## Filter Habit History
-*    04.01.01 Sort the list of habit history in reverse chronological order (most recent coming first).
+*    4.1.1 Sort the list of habit history in reverse chronological order (most recent coming first).
 
-*    04.02.01 Filter habit history (given a particular type).
+*    4.2.1 Filter habit history (given a particular type).
 
-*    04.03.01 Filter habit history (given a word from comment text).
+*    4.3.1 Filter habit history (given a word from comment text).
 
 ## Habit Following and Sharing
-*    05.01.01  Follow other’s habits  
+*    5.1.1  Follow other’s habits  
 
-*    05.02.01  Follow the user’s habits
+*    5.2.1  Follow the user’s habits
 
-*    05.03.01 View habit list
+*    5.3.1 View habit list
 
 ## Geolocation and Maps
-*    06.01.01 add_current_location(optional)
+*    6.1.1 add_current_location(optional)
 
-*    06.02.01 view_map(from filtered habit history)
+*    6.2.1 view_map(from filtered habit history)
 
-*    06.03.01 view_map_recentEvents(from follows)
+*    6.3.1 view_map_recentEvents(from follows)
 
-*    06.04.01 highlight_habit(from mine or follows within 5km)
+*    6.4.1 highlight_habit(from mine or follows within 5km)
 
 ## Offline Behavior
-*    07.01.01	Offline behavior
+*    7.1.1	Offline behavior
 
 
 ## "Wow" Factor
