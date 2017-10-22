@@ -1,11 +1,11 @@
 ### 2.1
 | Title  | Description |
 | ------------- | ------------- |
-| Use Case Name | History list |
+| Use Case Name | Add habit event |
 | Participating Actors | Participant of habit management |
 | Goal | To add a habit event into habit history upon finish a habit |
 | Trigger | A habit has completed (click finish) |
-| Precondition | A habit in-progress exists |
+| Precondition | A habit is in-progress |
 | Postcondition | On success, add habit event into history list |
 | Basic Flow | 1. A habit in-progress is finished (click finish)
 || 2. Add habit event into history list
@@ -26,7 +26,7 @@
 | Participating Actors | Participant of habit management |
 | Goal | Add a comment to habit events |
 | Trigger | Click comment |
-| Precondition | Habit events exist in habit history |
+| Precondition | A habit is in-progress |
 | Postcondition | On Success, add comment |
 | Basic Flow | 1. Click comment
 || 2. System shows a textbox to enter
@@ -69,7 +69,7 @@
 | Participating Actors | Participant of habit management |
 | Goal | View details of habit events |
 | Trigger | User click view habit event details |
-| Precondition | Habit event exists in habit history |
+| Precondition | Habit event exists |
 | Postcondition | On Success, show habit event details |
 | Basic Flow | 1. Click view details of a habit event
 || 2. The details of habit event display |
@@ -91,7 +91,7 @@
 | Participating Actors | Participant of habit management |
 | Goal | Edit details of habit events |
 | Trigger | Click edit on habit details |
-| Precondition | Habit event exists in habit history |
+| Precondition | Habit event exists |
 | Postcondition | On Success, details are edited |
 | Basic Flow | 1. Click edit habit details
 || 2. Show a textbox for user input
@@ -111,9 +111,9 @@
 | ------------- | ------------- |
 | Use Case Name | Delete habit event |
 | Participating Actors | Participant of habit management |
-| Goal | To remove a habit event from history |
+| Goal | To remove a habit event from list |
 | Trigger | Click delete |
-| Precondition | Habit event exists in habit history |
+| Precondition | Habit event exists |
 | Postcondition | On Success, delete the habit event |
 | Basic Flow | 1. Click delete
 || 2. Habit event is removed from the list |
