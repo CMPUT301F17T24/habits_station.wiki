@@ -2,8 +2,8 @@
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | Add new habit |
-| Participating Actors | Participant of habit management |
-| Goal| Add a new habit |
+| Participating Actors | Current user |
+| Goal | Add a new habit |
 | Trigger | Click add |
 | Precondition | User know what habit they want to add and the details of it | 
 | Postcondition | Append a habit into list and show up on screen |
@@ -25,7 +25,7 @@
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | Show schedule |
-| Participating Actors | Participant of habit management |
+| Participating Actors | Current user |
 | Goal | Show what day in a week user should do habit |
 | Trigger | Click view detail of a habit |
 | Precondition | User already set a date |
@@ -45,7 +45,7 @@
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | View details |
-| Participating Actors | Participant of habit management |
+| Participating Actors | Current user |
 | Goal | Show details of a habit |
 | Trigger | Click on one habit |
 | Precondition | Habit exists |
@@ -65,7 +65,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Edit details |
-| Participating Actors | Participant of habit management |
+| Participating Actors | Current user |
 | Goal | Details are updated |
 | Trigger | Click on edit inside view details |
 | Precondition | Habit exists |
@@ -89,7 +89,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Delete habit |
-| Participating Actors | Participant of habit management |
+| Participating Actors | Current user |
 | Goal | To delete a habit from habit list |
 | Trigger | Click delete |
 | Precondition | Habit exists |
@@ -109,7 +109,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Check schedule |
-| Participating Actors | Participant of habit management |
+| Participating Actors | Current user |
 | Goal | To view the schedule of the habit |
 | Trigger | Click check schedule |
 | Precondition | Habit exists and has a date |
@@ -129,7 +129,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Check stats |
-| Participating Actors | Participant of habit management |
+| Participating Actors | Current user |
 | Goal | To visualize how closely the participant is following a habit |
 | Trigger | Click on status in habit details |
 | Precondition | Habit exists |
@@ -144,4 +144,3 @@
 | Related Artifacts |
 | Notes |
 | Open Issues | 
-
