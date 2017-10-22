@@ -10,7 +10,8 @@
 | Postcondition | On Success, habit history list will be displayed in reversed chronological order |
 | Basic Flow | 1. User login successfully
 || 2. The list of all habit history sorted by date and time, in reverse chronological order (most recent coming first) and displayed on the screen. |
-| Exceptions | No habit exists |
+| Exceptions | 1. No habit exists 
+|| 2. Display an error message |
 | Related Use Cases | 1. Filtered habit history (particular type)
 || 2. Filtered habit history (keyword) |
 | Qualities |
@@ -35,7 +36,8 @@
 || 2. Choose a type keyword 
 || 3. The habits of the type are displayed |
 | Exceptions | 1. No habit in habit history 
-|| 2. No habit match the type |
+|| 2. No habit match the type
+|| 3. Display the corresponding error message |
 | Related Use Cases | View habit history |
 | Qualities |
 | Constraints |
@@ -59,7 +61,8 @@
 || 2. Enter a keyword
 || 3. Display all habit history with the keyword in the comment |
 | Exceptions | 1. No habit in habit history
-|| 2. No habit has given keyword in the comment |
+|| 2. No habit has given keyword in the comment 
+|| 3. Display the corresponding error message |
 | Related Use Cases | View habit history |
 | Qualities |
 | Constraints |
