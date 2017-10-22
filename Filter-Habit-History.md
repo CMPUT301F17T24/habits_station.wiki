@@ -3,7 +3,7 @@
 | **Item** | **Description** |
 | --- | --- |
 | Use Case Name | View habit history |
-| Participating Actors | Participant of habit management |
+| Participating Actors | Current user |
 | Goal | View all habit history list in reversed chronological order |
 | Trigger | Click view habit history |
 | Precondition | User has an associated account with habits |
@@ -26,7 +26,7 @@
 | **Item** | **Description** |
 | --- | --- |
 | Use Case Name | Filtered habit history (particular type) |
-| Participating Actor | Participant of habit management |
+| Participating Actor | Current user |
 | Goal | Filter the habits with a type | 
 | Trigger | Select a habit type
 | Precondition | User wants to view the habit history of a specific type |
@@ -50,7 +50,7 @@
 | **Item** | **Description** |
 | --- | --- |
 | Use Case Name | Filtered habit history (keyword) |
-| Participating Actor | Participant of habit management |
+| Participating Actor | Current user |
 | Goal | Filter all habits with a keyword |
 | Trigger | Select “Filter by Comment” |
 | Precondition | User wants to view the habit history list by keyword |
