@@ -32,7 +32,8 @@
 || 2. System shows a textbox to enter
 || 3. User enters comment
 || 4. Comment is added to the habit event |
-| Exceptions | 1. The input is invalid |
+| Exceptions | 1. The input is invalid 
+|| 2. System displays error message |
 | Qualities | Show text in good shape, no missing character |
 | Constraints | Length of comment no more than 20 characters |
 | Includes |
@@ -53,7 +54,8 @@
 | Basic Flow | 1. Click add photo |
 || 2. Select a photo
 || 3. Add photo to the habit event |
-| Exceptions | 1. The photo is oversized |
+| Exceptions | 1. The photo is oversized 
+|| 2. System displays an error message |
 | Qualities | Show photo, with no crop or distorsion |
 | Constraints | The size of photo does not exceed 65536 bytes |
 | Includes | 
@@ -74,7 +76,7 @@
 | Basic Flow | 1. Click view details of a habit event
 || 2. The details of habit event display |
 | Exceptions | 1. Nothing to show |
-|| 2. System do not response |
+|| 2. System do not respond |
 | Qualities | Show details with no missing information |
 | Constraints |
 | Includes | Edit details (habit events)
@@ -118,7 +120,7 @@
 | Basic Flow | 1. Click delete
 || 2. Habit event is removed from the list |
 | Exceptions | 
-| Qualities | Check exceptions, update correct details
+| Qualities | The habit is successfully removed from the list
 | Constraints |
 | Includes |
 | Extends | Edit details (habit events)
@@ -139,7 +141,8 @@
 | Basic Flow | 1. Participant clicks add photo
 || 2. Participant selects a photo
 || 3. System check the size of photo |
-| Exceptions | 1. The photo is oversized |
+| Exceptions | 1. The photo is oversized 
+|| 2. The photo is unsuccessfully added |
 | Qualities | Restrict the participant from adding oversized photos |
 | Constraints |
 | Includes |
