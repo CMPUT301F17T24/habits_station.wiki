@@ -3,6 +3,9 @@
 | ------------- | ------------- |
 | Habit Station | Refer to this application |
 | User | A single user of the application |
+| Current User | Refer to the app user myself |
+| Other User | Users other than myself |
+| System Administrator | People who has access to informations of the app that regular user does not have an access |
 | App | This application, where app users can use it to view, create, or edit their habits |
 | Habit Event | Refer to a single habit object |
 | Habit Events | Refer to a group of habit objects in context |
