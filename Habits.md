@@ -74,8 +74,9 @@
 || 2. Enter new information 
 || 3. Save changes
 | Exceptions | 1. Lack of information
-|| 2. Habit title is more than 20 characters |
-|| 3. Habit reason is more than 30 characters |
+|| 2. Habit title is more than 20 characters
+|| 3. Habit reason is more than 30 characters 
+|| 4. System displays the corresponding error message |
 | Qualities | Can edit title, reason, date to start, frequency |
 | Constraints | Date to start are not valid(later than today) |
 | Includes |
@@ -116,7 +117,7 @@
 | Postcondition | Schedule shows up |
 | Basic Flow | 1. Click check schedule
 || 2. Schedule shows up
-| Exceptions | There is no habit
+| Exceptions |
 | Qualities |
 | Constraints |
 | Includes |
@@ -136,7 +137,7 @@
 | Postcondition | Visual & Statistical status show up |
 | Basic Flow | 1. Click details of a habit |
 || 2. Click status |
-| Exceptions | 1. Habit not exist |
+| Exceptions |
 | Qualities | A graph and stats show up |
 | Constraints |
 | Includes |
