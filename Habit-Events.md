@@ -2,7 +2,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Add habit event |
-| Participating Actors | Participant of habit management |
+| Participating Actors | Current user |
 | Goal | To add a habit event into habit history upon finish a habit |
 | Trigger | A habit has completed (click finish) |
 | Precondition | A habit is in-progress |
@@ -23,7 +23,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Comment |
-| Participating Actors | Participant of habit management |
+| Participating Actors | Current user |
 | Goal | Add a comment to habit events |
 | Trigger | Click comment |
 | Precondition | A habit is in-progress |
@@ -45,7 +45,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Add photo |
-| Participating Actors | Participant of habit management |
+| Participating Actors | Current user |
 | Goal | Add a photo to habit events |
 | Trigger | Click add photo |
 | Precondition | User has a photo |
@@ -66,7 +66,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | View detail |
-| Participating Actors | Participant of habit management |
+| Participating Actors | Current user |
 | Goal | View details of habit events |
 | Trigger | User click view habit event details |
 | Precondition | Habit event exists |
@@ -88,7 +88,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Edit details |
-| Participating Actors | Participant of habit management |
+| Participating Actors | Current user |
 | Goal | Edit details of habit events |
 | Trigger | Click edit on habit details |
 | Precondition | Habit event exists |
@@ -110,7 +110,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Delete habit event |
-| Participating Actors | Participant of habit management |
+| Participating Actors | Current user |
 | Goal | To remove a habit event from list |
 | Trigger | Click delete |
 | Precondition | Habit event exists |
