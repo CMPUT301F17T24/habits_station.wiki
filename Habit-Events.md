@@ -132,7 +132,7 @@
 | ------------- | ------------- |
 | Use Case Name | Limit photo size |
 | Participating Actors | System administrator |
-| Goal | Assure the photo size is not overlimit |
+| Goal | Assure the photo size is not overlimit (65536 bytes) |
 | Trigger | User add photo |
 | Precondition | Participant selects add photo |
 | Postcondition | On Success, add photo to habit |
