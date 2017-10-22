@@ -3,7 +3,7 @@
 | **Item** | **Description** |
 | --- | --- |
 | Use Case Name | Sign up |
-| Participating Actors | Participant of habit management |
+| Participating Actors | Current user |
 | Goal | Create a new account for users |
 | Trigger | Click “sign up” button |
 | Precondition | New user or existing user wants a new account |
@@ -25,7 +25,7 @@
 | **Item** | **Description** |
 | --- | --- |
 | Use Case Name | Sign in |
-| Participating Actors | Participant of habit management |
+| Participating Actors | Current user |
 | Goal | Sign in with an account |
 | Trigger | Click “sign in” |
 | Precondition | Participant has an associated account |
