@@ -12,6 +12,7 @@
 || 2. User enters a username
 || 3. User clicks “sign up” on sign up page | 
 | Exceptions | 1. The username is used by another participant
+|| 2. Display an error message |
 | Qualities |
 | Constraints |
 | Includes |
@@ -35,6 +36,7 @@
 || 3. Click "sign in" in the sign in page
 || 4. The main page of the account is displayed |
 | Exceptions | 1. Can’t find the username
+|| 2. Display an error message |
 | Qualities |
 | Constraints |
 | Includes |
