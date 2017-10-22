@@ -1,60 +1,61 @@
 # Habits
 
-### US 01.01.01
+### 1.1
 | Title  | Description |
 | ------------- | ------------- | 
-| Use Case Name| Add new habit|
-| Participating Actors | People who want to manage habits |
-| Goal| Add a new habit|
+| Use Case Name | Add new habit |
+| Participating Actors | Participant of habit management |
+| Goal| Add a new habit |
 | Trigger | Click add |
-| Precondition | User know what habit is and habit’s detail| 
+| Precondition | User know what habit they want to add and the details of it | 
 | Postcondition | Append a habit into list and show up on screen |
-| Basic Flow | 1.user enter habit name 
-|| 2.enter why add the habit
-|| 3.when to start
-|| 4.how often to do it|
+| Basic Flow | 1. User enter habit name 
+|| 2. Enter why add the habit
+|| 3. When to start
+|| 4. How often to do it |
 | Exceptions | 
 | Qualities |
-| Constraints |1.len(habit_title) <= 20 && len(habit_reason) <= 30 |
+| Constraints | 1. The title of the habit should not exceed 20 characters
+|| 2. The habit reason should not exceed 30 characters |
 | Includes |
 | Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
-### US 01.02.01 
+### 1.2
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | Show schedule |
-| Participating Actors | People who want to manage habits|
-| Goal |Show what day in a week user should do habit|
-| Trigger |user click detail of a habit|
+| Participating Actors | Participant of habit management |
+| Goal | Show what day in a week user should do habit |
+| Trigger | Click view detail of a habit |
 | Precondition | User already set a date |
 | Postcondition | Show up on schedule |
-| Basic Flow |1. set up in add a habit or edit habit
-|| 2.show up on schedule|
+| Basic Flow | 1. Set up in add a habit or edit habit
+|| 2. Show up on schedule |
 | Exceptions | |
 | Qualities |
 | Constraints |
 | Includes |
-| Extends | add habit, edit habit, view detail|
+| Extends | Add habit, Edit habit, View detail |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
-### US 01.03.01
+### 1.3
 | Title  | Description |
 | ------------- | ------------- | 
-| Use Case Name | View details  
-| Participating Actors | People who want to manage habits |
+| Use Case Name | View details |
+| Participating Actors | Participant of habit management |
 | Goal | Show details of a habit |
-| Trigger | Click one habit |
+| Trigger | Click on one habit |
 | Precondition | Habit exists |
 | Postcondition | A new detail page shows up |
-| Basic Flow | 1 click
-|| 2 show up |
+| Basic Flow | 1. Click on the habit
+|| 2. Details of the habit show up |
 | Exceptions | | 
-| Qualities |tiltle, reason, date to start, how often a week are needed |
+| Qualities | Title, reason, date to start, active days schedule in a week of the habit |
 | Constraints |
 | Includes |
 | Extends |
@@ -62,84 +63,86 @@
 | Notes |
 | Open Issues | 
 
-### US 01.04.01
+### 1.4
 | Title  | Description |
 | ------------- | ------------- |
-| Use Case Name | Edit detail |
-| Participating Actors | People who want to manage habits |
+| Use Case Name | Edit details |
+| Participating Actors | Participant of habit management |
 | Goal | Details are updated |
-| Trigger | User clicks edit |
+| Trigger | Click on edit inside view details |
 | Precondition | Habit exists |
 | Postcondition | Info has been updated |
-| Basic Flow | 1. Click
-|| 2. Enter information |
-| Exceptions | 1 lack of information
-|| 2..len(habit_title) <= 20 && len(habit_reason) <= 30 |
-| Qualities | can edit title, reason, date to start, frequency |
-| Constraints | date to start are not valid(later than today) |
+| Basic Flow | 1. Click on edit details
+|| 2. Enter new information 
+|| 3. Save changes
+| Exceptions | 1. Lack of information
+|| 2. Habit title is more than 20 characters |
+|| 3. Habit reason is more than 30 characters |
+| Qualities | Can edit title, reason, date to start, frequency |
+| Constraints | Date to start are not valid(later than today) |
 | Includes |
-| Extends | view detail |
+| Extends | View details |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
 
-### US 01.05.01
+### 1.5
 | Title  | Description |
 | ------------- | ------------- |
-| Use Case Name | Delete habit
-| Participating Actors | People who want to manage habits
-| Goal | One habit has been deleted
-| Trigger | User click delete
-| Precondition | Habit exists
-| Postcondition | Habit Gone
-| Basic Flow | 1.User click delete
-|| 2.User confirm|
+| Use Case Name | Delete habit |
+| Participating Actors | Participant of habit management |
+| Goal | To delete a habit from habit list |
+| Trigger | Click delete |
+| Precondition | Habit exists |
+| Postcondition | Habit deleted |
+| Basic Flow | 1. Click delete
+|| 2. Confirm |
 | Exceptions |
-| Qualities |this habit wont show on habit list after deleted it
+| Qualities | Deleted habits does not show up in the habit list |
 | Constraints |
 | Includes |
-| Extends |
+| Extends | View details |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
-### US 01.07.01
+### 1.6
 | Title  | Description |
 | ------------- | ------------- |
-| Use Case Name | Check schedule
-| Participating Actors | People who want to manage habits
-| Goal | Check schedule 
-| Trigger | Click check schedule
-| Precondition | Already has habits and date
-| Postcondition | Schedule shows up
-| Basic Flow | 1.Click schedule
+| Use Case Name | Check schedule |
+| Participating Actors | Participant of habit management |
+| Goal | To view the schedule of the habit |
+| Trigger | Click check schedule |
+| Precondition | Habit exists and has a date |
+| Postcondition | Schedule shows up |
+| Basic Flow | 1. Click check schedule
 || 2. Schedule shows up
-| Exceptions |There is no habit
+| Exceptions | There is no habit
 | Qualities |
 | Constraints |
 | Includes |
-| Extends |view details
+| Extends | View details
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
-### US 01.08.01
+### 1.7
 | Title  | Description |
 | ------------- | ------------- |
-| Use Case Name | Check stats
-| Participating Actors | People who want to manage habits
-| Goal | Check what kind of habit 
-| Trigger | Click status of a habit in detail
-| Precondition | Habit exists
-| Postcondition | visual & statistical status show up
-| Basic Flow | 1 click detail of a habit
-||2. Click status
-| Exceptions | habit not exist
-| Qualities | one graph and stats show up
+| Use Case Name | Check stats |
+| Participating Actors | Participant of habit management |
+| Goal | To visualize how closely the participant is following a habit |
+| Trigger | Click on status in habit details |
+| Precondition | Habit exists |
+| Postcondition | Visual & Statistical status show up |
+| Basic Flow | 1. Click details of a habit |
+|| 2. Click status |
+| Exceptions | 1. Habit not exist |
+| Qualities | A graph and stats show up |
 | Constraints |
 | Includes |
-| Extends | view details
+| Extends | View details |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
