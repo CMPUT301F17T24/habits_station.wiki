@@ -5,7 +5,7 @@
 | Use Case Name | View habit history |
 | Participating Actors | Current user |
 | Goal | View all habit history list in reversed chronological order |
-| Trigger | Click view habit history |
+| Trigger | After user login successfully |
 | Precondition | User has an associated account with habits |
 | Postcondition | On Success, habit history list will be displayed in reversed chronological order |
 | Basic Flow | 1. User login successfully
@@ -29,7 +29,7 @@
 | Use Case Name | Filtered habit history (particular type) |
 | Participating Actor | Current user |
 | Goal | Filter the habits with a type | 
-| Trigger | Select a habit type
+| Trigger | Select a habit type keyword |
 | Precondition | User wants to view the habit history of a specific type |
 | Postcondition | On Success, habits of that type are displayed |
 | Basic Flow | 1. Click “Filter”
@@ -53,7 +53,7 @@
 | --- | --- |
 | Use Case Name | Filtered habit history (keyword) |
 | Participating Actor | Current user |
-| Goal | Filter all habits with a keyword |
+| Goal | Filter all habits with a keyword in comments |
 | Trigger | Select “Filter by Comment” |
 | Precondition | User wants to view the habit history list by keyword |
 | Postcondition | Habit history list with a keyword in the comment is displayed |
