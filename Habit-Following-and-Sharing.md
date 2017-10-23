@@ -4,20 +4,18 @@
 | Use Case Name | Follow other’s habits | 
 | Participating Actors | Current user | 
 | Goal | Allows the current user to follow other’s habits |
-| Trigger | Current user chooses to follow another user |
-| Precondition | Current user knows who to follow |
+| Trigger | Current user chooses to follow the habit |
+| Precondition | Current user knows the keywords related to some habit |
 | Postcondition | On Success, current user is permitted to follow other’s habits. |
-| Basic Flow | 1. Current user clicks follow
-|| 2. Current user enter another username
-|| 3. The user of the username entered is prompted to grant permission
-|| -------------------- Upon permission granted --------------------
-|| 4. Click on the profile of other users
-|| 5. Status of the user's habits displayed
-|| 6. Click on view habit events on one of the habit
-|| 7. Habit events displayed |
-| Exceptions | 1. Permission not granted
-|| 2. System displays a message of access denied |
-| Qualities |
+| Basic Flow | 1. System prompts current user to enter keyword
+|| 2. Current user submits the keyword
+|| 3. System lists matching habits, prompting for a selection
+|| 4. Current user browses and select a habit to follow 
+|| 5. System checks if the habit is allowed to be followed |
+| Exceptions | 1. If there are no matching habit
+|| 2. System displays an error message
+|| 3. System returns to step 1 |
+| Qualities | System responds in 2 seconds |
 | Constraints | Requires other user's permission |
 | Includes |
 | Extends | Habit |
@@ -32,19 +30,21 @@
 | Use Case Name | Follow the user’s habits |
 | Participating Actors | Other user |
 | Goal | Allow other users to follow the current user’s habits |
-| Trigger | Other user chooses to follow |
-| Precondition | Other users knows the current user |
+| Trigger | Other user chooses to follow the current user |
+| Precondition | Other user knows the keywords related to the current user’s habit |
 | Postcondition | On Success, other user is allowed to follow the current user’s habits  |
-| Basic Flow | 1. Other user submits a follow request to current user
-|| 2. Current user is prompted to accept or reject
-|| -------------------- After accepting request --------------------
-|| 3. Other users with permission are allowed to view your profile and your habit details, as the process in the use case "Follow other’s habits" |
-| Exceptions | 1. Current user rejects follow request
-|| 2.System sends a message to the user sending the request |
-| Qualities | 
+| Basic Flow | 1. System prompts other user to enter keywords
+|| 2. Other user submits a keyword
+|| 3. System lists matching habits of the current user, prompting for a selection
+|| 4. Other user browses and select a habit to follow 
+|| 5. System checks if the current user’s  habit is allowed to be followed |
+| Exceptions | 1. If there are no matching habit
+|| 2. System displays an error message
+|| 3. System returns to step 1 |
+| Qualities | System responds in 2 seconds
 | Constraints | Requires current user's permission
 | Includes |
-| extends | habit 
+| Extends | Habit 
 | Related Artifacts |
 | Notes |
 | Open Issues | 
@@ -55,17 +55,18 @@
 | ------------- | ------------- |
 | Use Case Name | View follows' list |
 | Participating Actors | Current user |
-| Goal | Display the habit statuses of all other users that are granted to follow by current user |
-| Trigger | Current user chooses to view the list of follows |
-| Precondition | Current user has other users allowed to follow |
+| Goal | Display the habit statuses of all following habits |
+| Trigger | Current user chooses to view the list of habit status |
+| Precondition | Current user has following habits |
 | Postcondition | On Success, current user views the following users’ habit statuses |
-| Basic Flow | 1. Current user selects to view follow's habit list
-|| 2. Habit list is displayed |
-| Exceptions | 1.If there are no follows
+| Basic Flow | 1.System prompts current user to do the next action
+|| 2. Current user selects to view follow's habit list
+|| 3. Habit list is displayed |
+| Exceptions | 1.If there are no following habits
 || 2. System displays an error message
 || 3. System returns to step 1 |
-| Qualities | 
-| Constraints | The habits are ordered by participant name, for each name order by habit title.
+| Qualities | System responds in 2 seconds
+| Constraints | The habits are followed by current user, ordered by participant name, for each name order by habit title |
 | Includes |
 | Extends | Habit
 | Related Artifacts |
