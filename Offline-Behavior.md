@@ -1,4 +1,4 @@
-### 7.1
+### UC 7-1
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | Offline behavior |
