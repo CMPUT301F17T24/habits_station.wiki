@@ -1,4 +1,4 @@
-### 6.1
+### UC 6-1
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | Add current location |
@@ -18,7 +18,7 @@
 | Notes |
 | Open Issues | 
 
-### 6.2
+### UC 6-2
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | View map (from filtered history list) |
@@ -40,7 +40,7 @@
 | Notes |
 | Open Issues | 
 
-### 6.3
+### UC 6-3
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | View map of recent events (from follows) |
@@ -60,7 +60,7 @@
 | Notes |
 | Open Issues | 
 
-### 6.4
+### UC 6-4
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | Highlight habit |
