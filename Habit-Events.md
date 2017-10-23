@@ -1,4 +1,4 @@
-### US 2-1
+### UC 2-1
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Add habit event |
@@ -19,7 +19,7 @@
 | Notes |
 | Open Issues | 
 
-### US 2-2
+### UC 2-2
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Comment |
@@ -37,12 +37,12 @@
 | Qualities | Show text in good shape, no missing character |
 | Constraints | Length of comment no more than 20 characters |
 | Includes |
-| Extends | US 2-5 Edit details (habit events) |
+| Extends | UC 2-5 Edit details (habit events) |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
-### US 2-3
+### UC 2-3
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Add photo |
@@ -59,13 +59,13 @@
 | Qualities | Show photo, with no crop or distorsion |
 | Constraints | The size of photo does not exceed 65536 bytes |
 | Includes | 
-| Extends | US 2-1 Add habit event
-||  US 2-5 Edit details (habit events) |
+| Extends | UC 2-1 Add habit event
+||  UC 2-5 Edit details (habit events) |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
-### US 2-4
+### UC 2-4
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | View detail |
@@ -80,14 +80,14 @@
 || 2. System do not respond |
 | Qualities | Show details with no missing information |
 | Constraints |
-| Includes | US 2-5 Edit details (habit events) |
+| Includes | UC 2-5 Edit details (habit events) |
 | Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
 
-### US 2-5
+### UC 2-5
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Edit details |
@@ -103,13 +103,13 @@
 | Qualities | Check exceptions, show editing activity in 2 sec |
 | Constraints | Comment is no more than 20 characters, the photo size is not over 65536 bytes |
 | Includes | 
-| Extends | US 2-4 View details (habit events) |
+| Extends | UC 2-4 View details (habit events) |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
 
-### US 2-6
+### UC 2-6
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Delete habit event |
@@ -124,13 +124,13 @@
 | Qualities | The habit is successfully removed from the list
 | Constraints |
 | Includes |
-| Extends | US 2-5 Edit details (habit events) |
+| Extends | UC 2-5 Edit details (habit events) |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
 
-### US 2-7
+### UC 2-7
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Limit photo size |
@@ -147,7 +147,7 @@
 | Qualities | Restrict the user from adding oversized photos |
 | Constraints |
 | Includes |
-| Extends | US 2-5 Edit details (habit events) |
+| Extends | UC 2-5 Edit details (habit events) |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
