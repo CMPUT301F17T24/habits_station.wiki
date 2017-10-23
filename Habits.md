@@ -36,7 +36,9 @@
 | Qualities |
 | Constraints |
 | Includes |
-| Extends | US 1-1 Add habit, US 1-3 View details, US 1-4 Edit details |
+| Extends | US 1-1 Add habit
+|| US 1-3 View details
+|| US 1-4 Edit details |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
