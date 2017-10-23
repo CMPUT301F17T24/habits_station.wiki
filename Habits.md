@@ -116,7 +116,7 @@
 | Precondition | Habit exists and has a date |
 | Postcondition | Schedule shows up |
 | Basic Flow | 1. Click check schedule
-|| 2. Schedule shows up
+|| 2. Schedule shows up |
 | Exceptions |
 | Qualities |
 | Constraints |
@@ -131,7 +131,7 @@
 | ------------- | ------------- |
 | Use Case Name | Check stats |
 | Participating Actors | Current user |
-| Goal | To visualize how closely the participant is following a habit |
+| Goal | To visualize how closely the user is following a habit |
 | Trigger | Click on status in habit details |
 | Precondition | Habit exists |
 | Postcondition | Visual & Statistical status show up |
