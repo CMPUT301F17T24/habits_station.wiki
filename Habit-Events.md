@@ -1,4 +1,4 @@
-### 2.1
+### US 2-1
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Add habit event |
@@ -19,7 +19,7 @@
 | Notes |
 | Open Issues | 
 
-### 2.2
+### US 2-2
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Comment |
@@ -37,12 +37,12 @@
 | Qualities | Show text in good shape, no missing character |
 | Constraints | Length of comment no more than 20 characters |
 | Includes |
-| Extends | Edit details (habit events) |
+| Extends | US 2-5 Edit details (habit events) |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
-### 2.3
+### US 2-3
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Add photo |
@@ -59,12 +59,13 @@
 | Qualities | Show photo, with no crop or distorsion |
 | Constraints | The size of photo does not exceed 65536 bytes |
 | Includes | 
-| Extends | Edit details (habit events) |
+| Extends | US 2-1 Add habit event
+||  US 2-5 Edit details (habit events) |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
-### 2.4
+### US 2-4
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | View detail |
@@ -79,14 +80,14 @@
 || 2. System do not respond |
 | Qualities | Show details with no missing information |
 | Constraints |
-| Includes | Edit details (habit events)
+| Includes | US 2-5 Edit details (habit events) |
 | Extends |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
 
-### 2.5
+### US 2-5
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Edit details |
@@ -102,13 +103,13 @@
 | Qualities | Check exceptions, show editing activity in 2 sec |
 | Constraints | Comment is no more than 20 characters, the photo size is not over 65536 bytes |
 | Includes | 
-| Extends | View details (habit events)
+| Extends | US 2-4 View details (habit events) |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
 
-### 2.6
+### US 2-6
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Delete habit event |
@@ -123,30 +124,30 @@
 | Qualities | The habit is successfully removed from the list
 | Constraints |
 | Includes |
-| Extends | Edit details (habit events)
+| Extends | US 2-5 Edit details (habit events) |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
 
-### 2.7
+### US 2-7
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Limit photo size |
 | Participating Actors | System administrator |
 | Goal | Assure the photo size is not overlimit (65536 bytes) |
 | Trigger | User add photo |
-| Precondition | Participant selects add photo |
+| Precondition | User selects add photo |
 | Postcondition | On Success, add photo to habit |
-| Basic Flow | 1. Participant clicks add photo
-|| 2. Participant selects a photo
+| Basic Flow | 1. User clicks add photo
+|| 2. User selects a photo
 || 3. System check the size of photo |
 | Exceptions | 1. The photo is oversized 
 || 2. The photo is unsuccessfully added |
-| Qualities | Restrict the participant from adding oversized photos |
+| Qualities | Restrict the user from adding oversized photos |
 | Constraints |
 | Includes |
-| Extends | Edit details (habit events)
+| Extends | US 2-5 Edit details (habit events) |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
