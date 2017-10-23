@@ -11,7 +11,7 @@
 | Basic Flow | 1. Click the “sign up” on main page 
 || 2. User enters a username
 || 3. User clicks “sign up” on sign up page | 
-| Exceptions | 1. The username is used by another participant
+| Exceptions | 1. The username is used by another user
 || 2. Display an error message |
 | Qualities |
 | Constraints |
@@ -29,7 +29,7 @@
 | Participating Actors | Current user |
 | Goal | Sign in with an account |
 | Trigger | Click “sign in” |
-| Precondition | Participant has an associated account |
+| Precondition | Current user has an associated account |
 | Postcondition | On Success, login to the main page of the account |
 | Basic Flow | 1. Click "sign in"
 || 2. User enters the username 
