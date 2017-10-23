@@ -1,4 +1,4 @@
-### 5.1
+### UC 5-1
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Follow other’s habits | 
@@ -18,13 +18,13 @@
 | Qualities | System responds in 2 seconds |
 | Constraints | Requires other user's permission |
 | Includes |
-| Extends | Habit |
+| Extends | UC 1 Habit |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
 
-### 5.2
+### UC 5-2
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Follow the user’s habits |
@@ -44,13 +44,13 @@
 | Qualities | System responds in 2 seconds
 | Constraints | Requires current user's permission
 | Includes |
-| Extends | Habit 
+| Extends | UC 1 Habit |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
 
-### 5.3
+### UC 5-3
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | View follows' list |
@@ -66,9 +66,9 @@
 || 2. System displays an error message
 || 3. System returns to step 1 |
 | Qualities | System responds in 2 seconds
-| Constraints | The habits are followed by current user, ordered by participant name, for each name order by habit title |
+| Constraints | The habits are followed by current user, ordered by username, for each name order by habit title |
 | Includes |
-| Extends | Habit
+| Extends | UC 1 Habit |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
