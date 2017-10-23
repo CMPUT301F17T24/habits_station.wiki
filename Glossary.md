@@ -53,5 +53,6 @@
 | Add habit | Where a user can create a new habit |
 | Habit(habit event) details | Where a user can see the details of an existing habit or habit event | 
 | Edit habit(habit event) | Where a user can make changes to an existing habit or habit events |
+| Schedule | Displays what habit the user should do today |
 | Friend | Where a user can follow other app users |
 | Photo Gallery | Display a list of user's submitted photos |
