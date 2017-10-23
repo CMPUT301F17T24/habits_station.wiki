@@ -1,4 +1,4 @@
-### US 1-1
+### UC 1-1
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | Add new habit |
@@ -21,7 +21,7 @@
 | Notes |
 | Open Issues | 
 
-### US 1-2
+### UC 1-2
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | Show schedule |
@@ -36,14 +36,14 @@
 | Qualities |
 | Constraints |
 | Includes |
-| Extends | US 1-1 Add habit
-|| US 1-3 View details
-|| US 1-4 Edit details |
+| Extends | UC 1-1 Add habit
+|| UC 1-3 View details
+|| UC 1-4 Edit details |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
-### US 1-3
+### UC 1-3
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | View details |
@@ -63,7 +63,7 @@
 | Notes |
 | Open Issues | 
 
-### US 1-4
+### UC 1-4
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Edit details |
@@ -82,13 +82,13 @@
 | Qualities | Can edit title, reason, date to start, frequency |
 | Constraints | Date to start are not valid(later than today) |
 | Includes |
-| Extends | US 1-3 View details |
+| Extends | UC 1-3 View details |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
 
-### US 1-5
+### UC 1-5
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Delete habit |
@@ -103,12 +103,12 @@
 | Qualities | Deleted habits does not show up in the habit list |
 | Constraints |
 | Includes |
-| Extends | US 1-3 View details |
+| Extends | UC 1-3 View details |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
-### US 1-6
+### UC 1-6
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Check schedule |
@@ -123,12 +123,12 @@
 | Qualities |
 | Constraints |
 | Includes |
-| Extends | US 1-3 View details |
+| Extends | UC 1-3 View details |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
-### US 1-7
+### UC 1-7
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Check stats |
@@ -143,7 +143,7 @@
 | Qualities | A graph and stats show up |
 | Constraints |
 | Includes |
-| Extends | US 1-3 View details |
+| Extends | UC 1-3 View details |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
