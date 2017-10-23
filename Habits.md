@@ -1,4 +1,4 @@
-### 1.1
+### US 1-1
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | Add new habit |
@@ -21,7 +21,7 @@
 | Notes |
 | Open Issues | 
 
-### 1.2
+### US 1-2
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | Show schedule |
@@ -36,12 +36,12 @@
 | Qualities |
 | Constraints |
 | Includes |
-| Extends | Add habit, Edit habit, View detail |
+| Extends | US 1-1 Add habit, US 1-3 View details, US 1-4 Edit details |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
-### 1.3
+### US 1-3
 | Title  | Description |
 | ------------- | ------------- | 
 | Use Case Name | View details |
@@ -61,7 +61,7 @@
 | Notes |
 | Open Issues | 
 
-### 1.4
+### US 1-4
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Edit details |
@@ -80,13 +80,13 @@
 | Qualities | Can edit title, reason, date to start, frequency |
 | Constraints | Date to start are not valid(later than today) |
 | Includes |
-| Extends | View details |
+| Extends | US 1-3 View details |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
 
-### 1.5
+### US 1-5
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Delete habit |
@@ -101,12 +101,12 @@
 | Qualities | Deleted habits does not show up in the habit list |
 | Constraints |
 | Includes |
-| Extends | View details |
+| Extends | US 1-3 View details |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
-### 1.6
+### US 1-6
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Check schedule |
@@ -121,12 +121,12 @@
 | Qualities |
 | Constraints |
 | Includes |
-| Extends | View details
+| Extends | US 1-3 View details |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
 
-### 1.7
+### US 1-7
 | Title  | Description |
 | ------------- | ------------- |
 | Use Case Name | Check stats |
@@ -141,7 +141,7 @@
 | Qualities | A graph and stats show up |
 | Constraints |
 | Includes |
-| Extends | View details |
+| Extends | US 1-3 View details |
 | Related Artifacts |
 | Notes |
 | Open Issues | 
