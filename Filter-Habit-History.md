@@ -1,4 +1,4 @@
-### US 4-1
+### UC 4-1
 
 | **Item** | **Description** |
 | --- | --- |
@@ -12,8 +12,8 @@
 || 2. The list of all habit history sorted by date and time, in reverse chronological order (most recent coming first) and displayed on the screen. |
 | Exceptions | 1. No habit exists 
 || 2. Display an error message |
-| Related Use Cases | US 4-2 Filtered habit history (particular type)
-|| US 4-3 Filtered habit history (keyword) |
+| Related Use Cases | UC 4-2 Filtered habit history (particular type)
+|| UC 4-3 Filtered habit history (keyword) |
 | Qualities |
 | Constraints |
 | Includes |
@@ -22,7 +22,7 @@
 | Notes |
 | Open Issues | 
 
-### US 4-2
+### UC 4-2
 
 | **Item** | **Description** |
 | --- | --- |
@@ -38,7 +38,7 @@
 | Exceptions | 1. No habit in habit history 
 || 2. No habit match the type
 || 3. Display the corresponding error message |
-| Related Use Cases | US 4-1 View habit history |
+| Related Use Cases | UC 4-1 View habit history |
 | Qualities |
 | Constraints |
 | Includes |
@@ -47,7 +47,7 @@
 | Notes |
 | Open Issues | 
 
-### US 4-3
+### UC 4-3
 
 | **Item** | **Description** |
 | --- | --- |
@@ -63,7 +63,7 @@
 | Exceptions | 1. No habit in habit history
 || 2. No habit has given keyword in the comment 
 || 3. Display the corresponding error message |
-| Related Use Cases | US 4-1 View habit history |
+| Related Use Cases | UC 4-1 View habit history |
 | Qualities |
 | Constraints |
 | Includes |
