@@ -22,9 +22,9 @@ Release plan
 1. View a habit event
     *   Check habit type
     *   Check schedule
-2. Add photo to event(optional)
-    *    under 65536 bytes
-3. Add, edit or delete a habit offline
+2. Take photos in habit event
+    *   Save and check size function in part5
+
 
  
 ## Nov. 13, 2017 (PART 4 DUE)
@@ -44,12 +44,14 @@ Release plan
 3. View habit list
    *  View list of habit status of all the participants I am granted to follow
    * ordered by the user’s identifier then habit title
- 
+4. Add, edit or delete a habit offline
  
 ## Nov. 27, 2017
 1. Add current location to event(optional)
 2. See the map of the user’s habit events
 3. See the map of recent habit events from the user’s following
+4. Add photo to event(Continue: save the photo)
+    *    under 65536 bytes
 
  
 ## Dec. 4, 2017 (PART 5 DUE)
