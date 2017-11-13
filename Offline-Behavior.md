@@ -14,6 +14,6 @@
 | Constraints |
 | Includes |
 | Extends |
-| Related Artifacts |
+| Related Artifacts | US 07.01.01
 | Notes |
 | Open Issues | 
