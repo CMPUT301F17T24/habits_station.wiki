@@ -19,7 +19,7 @@
 | Constraints | Requires other user's permission |
 | Includes |
 | Extends | UC 1 Habit |
-| Related Artifacts |
+| Related Artifacts | US 05.01.01
 | Notes |
 | Open Issues | 
 
@@ -45,7 +45,7 @@
 | Constraints | Requires current user's permission
 | Includes |
 | Extends | UC 1 Habit |
-| Related Artifacts |
+| Related Artifacts | US 05.02.01
 | Notes |
 | Open Issues | 
 
@@ -69,6 +69,6 @@
 | Constraints | The habits are followed by current user, ordered by username, for each name order by habit title |
 | Includes |
 | Extends | UC 1 Habit |
-| Related Artifacts |
+| Related Artifacts | US 05.03.01
 | Notes |
 | Open Issues | 
