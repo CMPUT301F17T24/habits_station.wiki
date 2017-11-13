@@ -15,7 +15,7 @@
 | Constraints |
 | Includes |
 | Extends |
-| Related Artifacts |
+| Related Artifacts | US 02.01.01
 | Notes |
 | Open Issues | 
 
@@ -38,7 +38,7 @@
 | Constraints | Length of comment no more than 20 characters |
 | Includes |
 | Extends | UC 2-5 Edit details (habit events) |
-| Related Artifacts |
+| Related Artifacts | US 02.02.01
 | Notes |
 | Open Issues | 
 
@@ -61,7 +61,7 @@
 | Includes | 
 | Extends | UC 2-1 Add habit event
 ||  UC 2-5 Edit details (habit events) |
-| Related Artifacts |
+| Related Artifacts | US 02.03.01
 | Notes |
 | Open Issues | 
 
@@ -82,7 +82,7 @@
 | Constraints |
 | Includes | UC 2-5 Edit details (habit events) |
 | Extends |
-| Related Artifacts |
+| Related Artifacts | US 02.04.01
 | Notes |
 | Open Issues | 
 
@@ -104,7 +104,7 @@
 | Constraints | Comment is no more than 20 characters, the photo size is not over 65536 bytes |
 | Includes | 
 | Extends | UC 2-4 View details (habit events) |
-| Related Artifacts |
+| Related Artifacts | US 02.05.01
 | Notes |
 | Open Issues | 
 
@@ -125,7 +125,7 @@
 | Constraints |
 | Includes |
 | Extends | UC 2-5 Edit details (habit events) |
-| Related Artifacts |
+| Related Artifacts | US 02.06.01
 | Notes |
 | Open Issues | 
 
@@ -148,6 +148,6 @@
 | Constraints |
 | Includes |
 | Extends | UC 2-5 Edit details (habit events) |
-| Related Artifacts |
+| Related Artifacts | US 02.07.01
 | Notes |
 | Open Issues | 
