@@ -14,7 +14,7 @@
 | Constraints | 
 | Includes |
 | Extends |
-| Related Artifacts |
+| Related Artifacts | US 06.01.01
 | Notes |
 | Open Issues | 
 
@@ -36,7 +36,7 @@
 | Constraints |
 | Includes |
 | Extends |
-| Related Artifacts |
+| Related Artifacts | US 06.02.01
 | Notes |
 | Open Issues | 
 
@@ -56,7 +56,7 @@
 | Constraints |
 | Includes |
 | Extends |
-| Related Artifacts |
+| Related Artifacts | US 06.03.01
 | Notes |
 | Open Issues | 
 
@@ -77,6 +77,6 @@
 | Constraints | Only habit events within 5km of current location is displayed |
 | Includes |
 | Extends |
-| Related Artifacts |
+| Related Artifacts | US 06.04.01
 | Notes |
 | Open Issues | 
