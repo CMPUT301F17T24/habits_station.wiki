@@ -17,7 +17,7 @@
 || 2. The habit reason should not exceed 30 characters |
 | Includes |
 | Extends |
-| Related Artifacts |
+| Related Artifacts | US 01.01.01, US 01.06.01
 | Notes |
 | Open Issues | 
 
@@ -39,7 +39,7 @@
 | Extends | UC 1-1 Add habit
 || UC 1-3 View details
 || UC 1-4 Edit details |
-| Related Artifacts |
+| Related Artifacts | US 01.02.01
 | Notes |
 | Open Issues | 
 
@@ -59,7 +59,7 @@
 | Constraints |
 | Includes |
 | Extends |
-| Related Artifacts |
+| Related Artifacts | US 01.03.01
 | Notes |
 | Open Issues | 
 
@@ -83,7 +83,7 @@
 | Constraints | Date to start are not valid(later than today) |
 | Includes |
 | Extends | UC 1-3 View details |
-| Related Artifacts |
+| Related Artifacts | US 01.04.01
 | Notes |
 | Open Issues | 
 
@@ -104,7 +104,7 @@
 | Constraints |
 | Includes |
 | Extends | UC 1-3 View details |
-| Related Artifacts |
+| Related Artifacts | US 01.05.01
 | Notes |
 | Open Issues | 
 
@@ -124,7 +124,7 @@
 | Constraints |
 | Includes |
 | Extends | UC 1-3 View details |
-| Related Artifacts |
+| Related Artifacts | US 01.07.01
 | Notes |
 | Open Issues | 
 
@@ -144,6 +144,6 @@
 | Constraints |
 | Includes |
 | Extends | UC 1-3 View details |
-| Related Artifacts |
+| Related Artifacts | US 01.08.01
 | Notes |
 | Open Issues | 
