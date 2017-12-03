@@ -66,6 +66,7 @@
 
 ## "Wow" Factor
 * Friend recommendation
+
   Enter a keyword related to a habit type, the system will recommend some friends for you.
 ---------------------------------------------------- 
 
