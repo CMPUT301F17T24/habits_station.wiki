@@ -13,3 +13,5 @@ Welcome to the habits_station wiki!
 5. [UML Diagram](https://github.com/CMPUT301F17T24/habits_station/wiki/UML-Diagram)
 
 6. [Reuse Statement](https://github.com/CMPUT301F17T24/habits_station/wiki/Reuse-Statement)
+
+7. [Promotion Video](https://youtu.be/CFybDbTyEVE)
