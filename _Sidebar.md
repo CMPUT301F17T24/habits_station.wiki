@@ -24,7 +24,7 @@ Project Part 3
 * [UML Diagram](https://github.com/CMPUT301F17T24/habits_station/wiki/UML-Diagram)
 
 Project Part 4
-* [Stay with release plan]
+* [Stay with release plan](https://github.com/CMPUT301F17T24/habits_station/wiki/Release-plan)
 
 Project Part 5
-* [Finalize the prototype]
+* [Finalize the prototype](https://github.com/CMPUT301F17T24/habits_station/wiki/Release-plan)
