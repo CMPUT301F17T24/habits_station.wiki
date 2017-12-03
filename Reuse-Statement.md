@@ -23,5 +23,17 @@ Author: wooloba (https://github.com/wooloba/lonelyTwitter/blob/master/app/src/ma
 8. Elasticsearch code -- Modified from team member's lab assignment code
 Author: xuanyi (https://github.com/wooloba/lonelyTwitter/blob/master/app/src/main/java/ca/ualberta/cs/lonelytwitter/LonelyTwitterActivity.java)
 
-9. Map code -- Modified from Android studio tutorial code
+9. Map code -- Inspired from Android studio tutorial code
 Author: Google (https://developers.google.com/maps/documentation/android-api/start)
+
+10. Toasts message -- Inspired from Android studio tutorial code
+Author: Google (https://developer.android.com/guide/topics/ui/notifiers/toasts.html)
+
+11. Current Location code -- Used in map
+Author: bugFree (https://github.com/CMPUT301W17T01/BugFree/blob/master/app/src/main/java/com/example/mac/bugfree/util/CurrentLocation.java)
+
+12. Espresso -- Used in tests
+Author: Google (https://developer.android.com/training/testing/espresso/index.html)
+
+13. Robotium -- Used in tests
+Author: Renas (https://github.com/RobotiumTech/robotium)
