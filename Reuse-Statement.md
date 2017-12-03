@@ -21,7 +21,7 @@ Author: wooloba (https://github.com/wooloba/lonelyTwitter/blob/master/app/src/ma
 Author: wooloba (https://github.com/wooloba/lonelyTwitter/blob/master/app/src/main/java/ca/ualberta/cs/lonelytwitter/LonelyTwitterActivity.java)
 
 8. Elasticsearch code -- Modified from team member's lab assignment code
-Author: xuanyi (https://github.com/wooloba/lonelyTwitter/blob/master/app/src/main/java/ca/ualberta/cs/lonelytwitter/LonelyTwitterActivity.java)
+Author: xuanyi (https://github.com/xuanyi35/lonelyTwitter/blob/elasticsearch/app/src/main/java/ca/ualberta/cs/lonelytwitter/ElasticsearchTweetController.java)
 
 9. Map code -- Inspired from Android studio tutorial code
 Author: Google (https://developers.google.com/maps/documentation/android-api/start)
@@ -37,3 +37,9 @@ Author: Google (https://developer.android.com/training/testing/espresso/index.ht
 
 13. Robotium -- Used in tests
 Author: Renas (https://github.com/RobotiumTech/robotium)
+
+14. Get location by GPS -- Used in location
+Author: BugFree (https://github.com/CMPUT301W17T01/BugFree/blob/master/app/src/main/java/com/example/mac/bugfree/activity/CreateEditMoodActivity.java)
+
+15. Check Image size -- Used in save imagine 
+Author: BugFree (https://github.com/CMPUT301W17T01/BugFree/blob/master/app/src/main/java/com/example/mac/bugfree/module/Image.java)
