@@ -65,9 +65,8 @@
 
 
 ## "Wow" Factor
-* Automatic alarming function:
-
-   This function will automatically set to notify user when a habit event ends.
+* Friend recommendation
+  Enter a keyword related to a habit type, the system will recommend some friends for you.
 ---------------------------------------------------- 
 
 # UC Menu Details
